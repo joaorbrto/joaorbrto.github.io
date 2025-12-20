@@ -76,6 +76,20 @@ main > section {
   color: var(--accent);
 }
 
+@media (max-width: 768px) {
+  .nav {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+}
+
+
 /* =========================
    HERO
 ========================= */
@@ -419,6 +433,39 @@ main > section {
   border-radius: 28px;
 }
 
+@media (max-width: 768px) {
+  .sobre {
+    padding: 80px 24px 120px; /* respiro lateral mobile */
+  }
+
+  .sobre-top {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .sobre-top h2 {
+    font-size: 40px;
+    line-height: 1.1;
+  }
+
+  .sobre-texts {
+    width: 100%;
+  }
+
+  .sobre-lead {
+    font-size: 22px;
+    line-height: 1.4;
+  }
+
+  .sobre-text {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .sobre-image img {
+    height: auto;
+  }
+}
 
 
 /* =========================
