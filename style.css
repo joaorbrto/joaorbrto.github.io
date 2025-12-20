@@ -83,11 +83,18 @@ main > section {
   }
 
   .nav-links {
-    flex-wrap: wrap;
+    display: flex;
+    flex-wrap: nowrap;        /* NÃO quebrar linha */
     justify-content: center;
-    gap: 16px;
+    gap: 32px;                /* mais respiro entre 3 itens */
+  }
+
+  /* Esconde itens extras no mobile */
+  .nav-links .desktop-only {
+    display: none;
   }
 }
+
 
 
 /* =========================
