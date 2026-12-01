@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Groovefy — João Roberto</title>
+  <meta
+    name="description"
+    content="Groovefy: app iOS de descoberta musical com IA on-device (Foundation Models), OpenAI como fallback, MusicKit e CloudKit. Estudo de caso técnico."
+  />
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="stylesheet" href="projeto.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a href="../index.html" class="logo">João Roberto</a>
+
+      <ul class="nav-links">
+        <li><a href="../index.html#projetos">Projetos</a></li>
+        <li class="desktop-only"><a href="../index.html#sobre">Sobre</a></li>
+        <li class="desktop-only"><a href="../index.html#habilidades">Habilidades</a></li>
+        <li class="desktop-only"><a href="../index.html#experiencia">Experiência</a></li>
+        <li><a href="../index.html#contato">Contato</a></li>
+        <li>
+          <a
+            href="https://drive.google.com/file/d/1GYJ-5lvi4R1u2M4M6CRhpkGlU-dkAgyd/view?usp=sharing"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Currículo
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="pd">
+    <!-- HERO -->
+    <section class="pd-hero">
+      <a href="../index.html#projetos" class="pd-back">← Voltar aos projetos</a>
+
+      <div class="pd-hero-grid">
+        <div class="pd-hero-text">
+          <span class="projeto-tag pd-tag">Aplicativo iOS · Estudo de caso</span>
+
+          <h1 class="pd-title">
+            <img src="../img/groovefy/logo.svg" alt="Groovefy" class="pd-logo" />
+          </h1>
+
+          <p class="pd-slogan">More Groove for You</p>
+
+          <p class="pd-lead">
+            App de descoberta musical que transforma uma frase ("dirigindo à
+            noite", "foco para a prova") em uma playlist no Apple Music. A IA
+            interpreta a <strong>intenção</strong>; quem escolhe as músicas é um
+            motor de recomendação próprio sobre o catálogo real do MusicKit.
+            Por isso nenhuma faixa é inventada.
+          </p>
+
+          <div class="pd-actions">
+            <a
+              href="https://apps.apple.com/br/app/groovefy/id6834848003"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="pd-btn pd-btn-primary"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.65l.05-.03ZM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.1 1.76-.96 2.8 1.01.08 2.05-.52 2.68-1.28Z"/>
+              </svg>
+              Baixe na App Store
+            </a>
+          </div>
+        </div>
+
+        <div class="pd-hero-image">
+          <img src="../img/groovefythumb.png" alt="Telas do Groovefy: Charts, Para este momento e detalhes de playlist" />
+        </div>
+      </div>
+    </section>
+
+    <!-- NÚMEROS -->
+    <section class="pd-section">
+      <ul class="pd-stats">
+        <li><strong>~12,7 mil</strong><span>linhas de Swift em 117 arquivos</span></li>
+        <li><strong>3 camadas</strong><span>de IA com fallback: on-device → OpenAI → heurística</span></li>
+        <li><strong>100%</strong><span>das faixas validadas no catálogo do Apple Music</span></li>
+        <li><strong>3 idiomas</strong><span>PT, EN e ZH via String Catalogs</span></li>
+      </ul>
+    </section>
+
+    <!-- FICHA TÉCNICA -->
+    <section class="pd-section">
+      <dl class="pd-facts">
+        <div>
+          <dt>Contexto</dt>
+          <dd>Macro Challenge, Apple Developer Academy | IFCE. Publicado na App Store.</dd>
+        </div>
+        <div>
+          <dt>Meus papéis</dt>
+          <dd>Scrum Master, pesquisa com usuários (UX Research) e desenvolvimento iOS</dd>
+        </div>
+        <div>
+          <dt>Plataformas</dt>
+          <dd>iOS / iPadOS 17.5+, macOS (Apple Silicon) e visionOS</dd>
+        </div>
+        <div>
+          <dt>Stack</dt>
+          <dd>Swift, UIKit + SwiftUI, Swift Concurrency, MusicKit, Foundation Models, CloudKit</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- MEU PAPEL -->
+    <section class="pd-section">
+      <h2 class="pd-h2">Meu papel</h2>
+      <p class="pd-intro">
+        Num time de 5 pessoas, atuei em três frentes, do problema até o código.
+      </p>
+
+      <div class="pd-roles">
+        <article class="pd-role">
+          <span class="pd-role-tag">Processo</span>
+          <h3>Scrum Master</h3>
+          <p>
+            Responsável pelo ritmo do time: organização das sprints e do
+            backlog no Notion, acompanhamento das tarefas de código no GitHub e
+            preparação para cada checkpoint do desafio. Também cuidava para que
+            os impedimentos não travassem a entrega.
+          </p>
+        </article>
+
+        <article class="pd-role">
+          <span class="pd-role-tag">Produto &amp; UX</span>
+          <h3>Pesquisa com usuários</h3>
+          <p>
+            Escrevi perguntas-guia de investigação, sintetizei entrevistas em
+            <strong>mapas de empatia</strong> e <strong>personas</strong> e
+            propus a ideia de uma "função flow": playlists com músicas que você
+            ainda não conhece, mas que são do seu nicho. Ela virou o
+            <strong>núcleo de descoberta</strong> do app.
+          </p>
+        </article>
+
+        <article class="pd-role">
+          <span class="pd-role-tag">Engenharia</span>
+          <h3>Desenvolvimento iOS</h3>
+          <p>
+            Implementação da arquitetura de navegação, da camada de IA e da
+            integração com MusicKit e CloudKit descritas abaixo, junto com o
+            Tech Lead e o restante do time de desenvolvimento.
+          </p>
+        </article>
+      </div>
+
+      <ul class="pd-team">
+        <li><strong>Gilberto Neto</strong><span>Product Manager · Marketing</span></li>
+        <li><strong>Hadassa Vitória</strong><span>Design Lead</span></li>
+        <li class="is-me"><strong>João Roberto</strong><span>Scrum Master · UX Research · Dev</span></li>
+        <li><strong>Leo Cavalcante</strong><span>Tech Lead</span></li>
+        <li><strong>Yago Ramos</strong><span>Desenvolvimento</span></li>
+      </ul>
+    </section>
+
+    <!-- MÉTODO -->
+    <section class="pd-section">
+      <h2 class="pd-h2">Como trabalhamos</h2>
+      <p class="pd-intro">
+        <strong>Challenge Based Learning</strong> para descobrir o problema
+        certo e <strong>Scrum</strong> para entregar, com checkpoints externos de
+        design e de arquitetura antes da versão final.
+      </p>
+
+      <ol class="pd-phases">
+        <li>
+          <span class="pd-phase-k">Engage</span>
+          <h3>Do tema à pergunta</h3>
+          <p>
+            Brainstorm de big ideas até chegar em <em>Música</em> e na pergunta
+            essencial: <em>como criar trilhas sonoras que acompanhem e elevem
+            cada momento da vida?</em>
+          </p>
+        </li>
+        <li>
+          <span class="pd-phase-k">Investigate</span>
+          <h3>Pesquisa</h3>
+          <p>
+            Desk research, questionário quantitativo e entrevistas qualitativas.
+            Organizamos certezas, suposições e dúvidas, agrupamos padrões e
+            criamos personas e mapas de empatia. Fizemos benchmark de
+            Spotify, Apple Music e concorrentes.
+          </p>
+        </li>
+        <li>
+          <span class="pd-phase-k">Act</span>
+          <h3>Escopo → MVP → App</h3>
+          <p>
+            Priorização do MVP (playlists com IA, charts, amigos), user flow,
+            wireframes low-fi, protótipo em alta no Figma, implementação em
+            sprints e publicação na App Store.
+          </p>
+        </li>
+      </ol>
+
+      <div class="pd-method">
+        <div class="pd-timeline">
+          <h3>Marcos</h3>
+          <ul>
+            <li><time>08/08</time>Pergunta essencial + desafio</li>
+            <li><time>22/08</time>Escopo do produto a partir da pesquisa</li>
+            <li><time>28/08</time>Mid-Challenge Review com a Apple</li>
+            <li><time>29/08</time>Protótipo em alta do fluxo principal</li>
+            <li><time>22/09</time>Design Critique</li>
+            <li><time>29/09</time>Review de Arquitetura de Software</li>
+            <li><time>09/10</time>Review do App V1</li>
+          </ul>
+        </div>
+
+        <div class="pd-tools">
+          <h3>Ferramentas do time</h3>
+          <dl>
+            <div><dt>Sprints e tarefas</dt><dd>Notion (Scrum)</dd></div>
+            <div><dt>Tarefas de código</dt><dd>GitHub</dd></div>
+            <div><dt>Pesquisa e visão geral</dt><dd>FigJam</dd></div>
+            <div><dt>Interface</dt><dd>Figma</dd></div>
+            <div><dt>Padrões</dt><dd>Guia de padrão de código do time</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- PESQUISA → PRODUTO -->
+    <section class="pd-section">
+      <h2 class="pd-h2">Da pesquisa ao código</h2>
+      <p class="pd-intro">
+        Cada decisão técnica importante veio de uma dor observada nas entrevistas.
+      </p>
+
+      <div class="pd-trace">
+        <div class="pd-trace-head">
+          <span>O que a pesquisa mostrou</span>
+          <span>Decisão de produto</span>
+          <span>Como foi implementado</span>
+        </div>
+        <div class="pd-trace-row">
+          <p>Demora para escolher a música certa em momentos como o treino.</p>
+          <p data-label="Decisão">Playlist a partir de uma frase sobre o momento.</p>
+          <p data-label="Implementação">Prompt livre → intenção estruturada pela IA → playlist pronta.</p>
+        </div>
+        <div class="pd-trace-row">
+          <p>Pouca conexão com os hits do momento; as playlists disponíveis não capturam bem as emoções.</p>
+          <p data-label="Decisão">Foco em <strong>descoberta</strong>, não em repetir o que a pessoa já ouve.</p>
+          <p data-label="Implementação"><code>DiscoveryEngine</code> exclui artistas da biblioteca e do histórico e pula o hit nº 1.</p>
+        </div>
+        <div class="pd-trace-row">
+          <p>A descoberta de músicas novas passa muito por recomendações de amigos.</p>
+          <p data-label="Decisão">Camada social simples, sem cadastro.</p>
+          <p data-label="Implementação">Amigos via QR code e perfis públicos no CloudKit.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROBLEMA -->
+    <section class="pd-section pd-split">
+      <h2>O problema técnico</h2>
+      <div class="pd-split-body">
+        <p class="pd-big">
+          Pedir para um LLM "me dê 30 músicas" gera faixas que não existem e
+          repete sempre os mesmos hits.
+        </p>
+        <p>
+          A primeira versão fazia exatamente isso: o modelo listava títulos e o
+          app tentava achá-los no catálogo. O resultado tinha alucinações,
+          buscas falhando e pouca descoberta. A solução foi
+          <strong>separar responsabilidades</strong>: a IA só descreve
+          <em>o que</em> o usuário quer, e um motor determinístico sobre o
+          MusicKit decide <em>quais</em> músicas reais entram na playlist.
+        </p>
+      </div>
+    </section>
+
+    <!-- ARQUITETURA -->
+    <section class="pd-section">
+      <h2 class="pd-h2">Pipeline de geração</h2>
+      <p class="pd-intro">
+        Do texto livre até a playlist salva na biblioteca do usuário, tudo com
+        <code>async/await</code> e com o status de cada etapa sendo exibido na UI.
+      </p>
+
+      <ol class="pd-flow">
+        <li>
+          <span class="pd-flow-k">Entrada</span>
+          <h3>Prompt + perfil de gosto</h3>
+          <p>Texto livre + gêneros, artistas e momentos do onboarding (<code>TasteProfile</code>), usados só como contexto.</p>
+        </li>
+        <li>
+          <span class="pd-flow-k">IA · intenção</span>
+          <h3><code>DiscoveryIntentExtractor</code></h3>
+          <p>
+            <b>1.</b> Foundation Models on-device (iOS 26)<br />
+            <b>2.</b> OpenAI Responses API em JSON mode<br />
+            <b>3.</b> Heurística local
+          </p>
+          <p class="pd-flow-out">→ <code>seedArtists</code>, <code>genres</code>, <code>searchTerms</code></p>
+        </li>
+        <li>
+          <span class="pd-flow-k">Recomendação</span>
+          <h3><code>DiscoveryEngine</code></h3>
+          <p>Grafo de artistas similares (até 2 saltos), exclusão do que o usuário já conhece, mistura com playlists de humor e ranking por gênero.</p>
+        </li>
+        <li>
+          <span class="pd-flow-k">Saída</span>
+          <h3>Prévia → Apple Music</h3>
+          <p>O usuário revisa e remove faixas; o app cria a playlist via <code>MusicLibrary</code>, após checar autorização e assinatura.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- DECISÕES -->
+    <section class="pd-section">
+      <h2 class="pd-h2">Decisões técnicas</h2>
+      <p class="pd-intro">Os pontos de engenharia que mais pesaram no resultado.</p>
+
+      <div class="pd-decisions">
+
+        <!-- 1 -->
+        <article class="pd-decision">
+          <div class="pd-decision-text">
+            <span class="pd-step-num">01</span>
+            <h3>IA on-device primeiro, com saída tipada</h3>
+            <p>
+              Em aparelhos com Apple Intelligence, a intenção é extraída pelo
+              modelo local do framework <strong>Foundation Models</strong>, que
+              é rápido, gratuito e privado. Com <code>@Generable</code> e
+              <code>@Guide</code>, o modelo devolve direto uma struct Swift com
+              limites de tamanho, sem parsing de texto.
+            </p>
+            <p>
+              Se o modelo local não estiver disponível ou falhar, o app cai para
+              uma chamada curta à OpenAI e, por último, para uma heurística. A
+              geração nunca fica sem resposta.
+            </p>
+          </div>
+<pre class="pd-code"><code><span class="t">@Generable</span>
+<span class="k">struct</span> GeneratedIntent {
+  <span class="t">@Guide</span>(description: <span class="s">"3 to 6 real artists…"</span>, .count(<span class="n">1</span>...<span class="n">6</span>))
+  <span class="k">var</span> seedArtists: [<span class="t">String</span>]
+
+  <span class="t">@Guide</span>(description: <span class="s">"1 to 4 music genres…"</span>, .count(<span class="n">1</span>...<span class="n">4</span>))
+  <span class="k">var</span> genres: [<span class="t">String</span>]
+
+  <span class="t">@Guide</span>(description: <span class="s">"1 to 3 short phrases…"</span>, .count(<span class="n">1</span>...<span class="n">3</span>))
+  <span class="k">var</span> searchTerms: [<span class="t">String</span>]
+}
+
+<span class="k">let</span> session = <span class="t">LanguageModelSession</span>(instructions: instructions)
+<span class="k">let</span> intent = <span class="k">try await</span> session.respond(
+  to: prompt, generating: <span class="t">GeneratedIntent</span>.<span class="k">self</span>
+)</code></pre>
+        </article>
+
+        <!-- 2 -->
+        <article class="pd-decision">
+          <div class="pd-decision-text">
+            <span class="pd-step-num">02</span>
+            <h3>Concorrência estruturada no motor de descoberta</h3>
+            <p>
+              O <code>DiscoveryEngine</code> faz dezenas de requisições ao
+              catálogo: resolve artistas-semente, busca similares, top songs e
+              playlists de humor. Etapas independentes rodam em paralelo com
+              <code>async let</code>, e as listas de artistas são processadas em
+              <code>withTaskGroup</code>.
+            </p>
+            <p>
+              Ao mesmo tempo, o app monta o conjunto de artistas que o usuário
+              já conhece (até 300 da biblioteca + tocados recentemente) para
+              <strong>excluí-los</strong>, com normalização sem acento e sem
+              caixa. O foco é descoberta, não repetição.
+            </p>
+          </div>
+<pre class="pd-code"><code><span class="c">// etapas independentes em paralelo</span>
+<span class="k">async let</span> known = knownArtistNames(
+  profileArtists: taste.artists
+)
+<span class="k">async let</span> seeds = resolveArtists(named: seedNames)
+<span class="k">async let</span> mood  = moodSongs(terms: intent.searchTerms)
+
+<span class="k">let</span> excluded = <span class="k">await</span> known
+  .union(<span class="k">await</span> seeds.map { normalize($0.name) })
+
+<span class="c">// fan-out por artista, preservando a ordem original</span>
+<span class="k">await</span> withTaskGroup(of: (<span class="t">Int</span>, <span class="t">Artist</span>?).<span class="k">self</span>) { group <span class="k">in</span>
+  <span class="k">for</span> (i, name) <span class="k">in</span> names.enumerated() {
+    group.addTask {
+      <span class="k">var</span> req = <span class="t">MusicCatalogSearchRequest</span>(
+        term: name, types: [<span class="t">Artist</span>.<span class="k">self</span>]
+      )
+      req.limit = <span class="n">1</span>
+      <span class="k">return</span> (i, <span class="k">try</span>? <span class="k">await</span> req.response().artists.first)
+    }
+  }
+  …
+}</code></pre>
+        </article>
+
+        <!-- 3 -->
+        <article class="pd-decision">
+          <div class="pd-decision-text">
+            <span class="pd-step-num">03</span>
+            <h3>Algoritmo de montagem da playlist</h3>
+            <p>
+              A seleção final equilibra relevância e variedade com regras
+              explícitas e configuráveis:
+            </p>
+            <ul class="pd-list">
+              <li>Grafo de artistas similares com <strong>2º salto</strong> quando o 1º traz pouca variedade</li>
+              <li>Pula o hit nº 1 de cada artista para ir um pouco mais fundo</li>
+              <li><strong>Score de gênero</strong>: aderência ao pedido vale 2, ao gosto do usuário vale 1 (desempate)</li>
+              <li>Cota de <strong>70% descoberta / 30% playlists de humor</strong></li>
+              <li>No máximo 2 faixas por artista e deduplicação por <code>MusicItemID</code></li>
+            </ul>
+          </div>
+<pre class="pd-code"><code><span class="k">func</span> genreScore(<span class="k">_</span> song: <span class="t">Song</span>) -> <span class="t">Int</span> {
+  (matches(song, request) ? <span class="n">2</span> : <span class="n">0</span>) +
+  (matches(song, taste)   ? <span class="n">1</span> : <span class="n">0</span>)
+}
+
+picks = picks.shuffled()
+             .sorted { genreScore($0) > genreScore($1) }
+
+<span class="k">let</span> moodQuota = config.count - <span class="t">Int</span>(<span class="t">Double</span>(config.count) * <span class="n">0.7</span>)
+
+<span class="k">func</span> add(<span class="k">_</span> song: <span class="t">Song</span>) -> <span class="t">Bool</span> {
+  <span class="k">let</span> key = normalize(song.artistName)
+  <span class="k">guard</span> !seen.contains(song.id),
+        perArtist[key, default: <span class="n">0</span>] < config.maxSongsPerArtist
+  <span class="k">else</span> { <span class="k">return false</span> }
+  …
+}</code></pre>
+        </article>
+
+        <!-- 4 -->
+        <article class="pd-decision">
+          <div class="pd-decision-text">
+            <span class="pd-step-num">04</span>
+            <h3>Degradação graciosa e parsing resiliente</h3>
+            <p>
+              Se a descoberta encontrar menos de 8 músicas (por exemplo, num
+              pedido muito nichado), o app aciona o fluxo antigo: o LLM sugere
+              faixas e <strong>cada uma é validada</strong> por busca no
+              catálogo antes de entrar na prévia.
+            </p>
+            <p>
+              Respostas de LLM nem sempre vêm no formato esperado. A camada de
+              parsing extrai o JSON de <code>output_text</code> ou
+              <code>output[].content</code>, remove cercas de markdown e aceita
+              variações de chave (<code>title</code>, <code>song</code>,
+              <code>track</code>…) antes de decodificar.
+            </p>
+          </div>
+<pre class="pd-code"><code><span class="k">let</span> songs = <span class="k">await</span> engine
+  .buildPlaylist(intent: intent, taste: taste)
+
+<span class="k">if</span> songs.count >= <span class="t">Self</span>.minimumDiscoverySongs {
+  <span class="k">return</span> songs
+}
+
+<span class="c">// fallback: LLM sugere, catálogo valida</span>
+<span class="k">let</span> suggestions = <span class="k">try await</span> llmPlannerType
+  .generateTrackList(from: prompt, count: <span class="t">Self</span>.targetCount)
+<span class="k">let</span> fallback = <span class="k">try await</span> searchCatalog(for: suggestions)
+<span class="k">return</span> fallback.isEmpty ? songs : fallback</code></pre>
+        </article>
+
+        <!-- 5 -->
+        <article class="pd-decision">
+          <div class="pd-decision-text">
+            <span class="pd-step-num">05</span>
+            <h3>Rede social sem backend, só com CloudKit</h3>
+            <p>
+              Perfis públicos e amizades ficam no banco público do CloudKit.
+              Adicionar um amigo é escanear um <strong>QR code</strong>. Os
+              registros usam <strong>IDs determinísticos</strong>
+              (<code>Friendship_&lt;owner&gt;_&lt;friend&gt;</code>), o que
+              torna as escritas idempotentes.
+            </p>
+            <p>
+              Como cada usuário só pode editar os próprios registros, a amizade
+              é espelhada nos dois lados e sincronizada com consultas paralelas
+              (entrada e saída). Conflitos são resolvidos por
+              <strong>last-writer-wins</strong> usando
+              <code>modificationDate</code> e salvos em lote.
+            </p>
+          </div>
+<pre class="pd-code"><code><span class="c">// amizades que eu criei e que criaram comigo</span>
+<span class="k">async let</span> outgoing = queryFriendships(
+  field: <span class="s">"ownerID"</span>, equals: me)
+<span class="k">async let</span> incoming = queryFriendships(
+  field: <span class="s">"friendID"</span>, equals: me)
+<span class="k">let</span> (out, inc) = <span class="k">try await</span> (outgoing, incoming)
+
+<span class="k">for</span> theirs <span class="k">in</span> inc {
+  <span class="k">if let</span> my = mine[other],
+     myStatus != theirStatus, theirDate > myDate {
+    my[<span class="s">"status"</span>] = theirStatus      <span class="c">// last-writer-wins</span>
+    toSave.append(my)
+  }
+}
+
+<span class="k">try await</span> database.modifyRecords(
+  saving: toSave, deleting: [],
+  savePolicy: .allKeys, atomically: <span class="k">false</span>
+)</code></pre>
+        </article>
+
+        <!-- 6 -->
+        <article class="pd-decision">
+          <div class="pd-decision-text">
+            <span class="pd-step-num">06</span>
+            <h3>Arquitetura: Coordinators + MVVM</h3>
+            <p>
+              A navegação fica em <strong>Coordinators</strong>
+              (<code>AppCoordinator</code> → Splash, Onboarding, Login,
+              TabBar), e as telas não conhecem umas às outras. Cada feature segue
+              <strong>MVVM</strong>, com UIKit e SwiftUI convivendo via
+              <code>UIHostingController</code>.
+            </p>
+            <p>
+              Dependências entram por protocolo: o planner de IA é injetado
+              como <code>LLMPlanner.Type</code> e o provedor de música implementa
+              <code>MusicProvidering</code>, com implementações padrão em
+              extension. Assim a lógica fica desacoplada do serviço e pode ser
+              substituída em testes.
+            </p>
+          </div>
+<pre class="pd-code"><code><span class="k">public protocol</span> <span class="t">MusicProvidering</span> {
+  <span class="k">var</span> providerType: <span class="t">MusicProviderType</span> { <span class="k">get</span> }
+  <span class="k">func</span> authorize(presentingFrom vc: <span class="t">UIViewController</span>?)
+    <span class="k">async throws</span>
+  <span class="k">func</span> fetchUserProfile() <span class="k">async throws</span> -> <span class="t">User</span>
+  <span class="k">func</span> createPlaylist(name: <span class="t">String</span>,
+                      tracks: [<span class="t">Track</span>]) <span class="k">async throws</span> -> <span class="t">Playlist</span>
+}
+
+<span class="t">@MainActor</span>
+<span class="k">final class</span> <span class="t">AppleMusicProvider</span>: <span class="t">MusicProvidering</span> { … }
+
+<span class="k">public protocol</span> <span class="t">LLMPlanner</span> {
+  <span class="k">static func</span> generateTrackList(from: <span class="t">String</span>, count: <span class="t">Int</span>)
+    <span class="k">async throws</span> -> [<span class="t">LLMTrackSuggestion</span>]
+}</code></pre>
+        </article>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section class="pd-section pd-split">
+      <h2>Stack</h2>
+      <div class="pd-split-body">
+        <dl class="pd-stack-table">
+          <div><dt>Linguagem</dt><dd>Swift · async/await · actors · <code>@MainActor</code> · <code>Sendable</code></dd></div>
+          <div><dt>UI</dt><dd>UIKit · SwiftUI · Rive (animações) · Combine</dd></div>
+          <div><dt>IA</dt><dd>Foundation Models (on-device) · OpenAI Responses API</dd></div>
+          <div><dt>Música</dt><dd>MusicKit · MusadoraKit (histórico e estatísticas de escuta)</dd></div>
+          <div><dt>Dados</dt><dd>CloudKit (banco público) · Keychain · UserDefaults</dd></div>
+          <div><dt>Produto</dt><dd>String Catalogs (PT/EN/ZH) · App Store Connect</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- FUNCIONALIDADES -->
+    <section class="pd-section">
+      <h2 class="pd-h2">O que o usuário vê</h2>
+
+      <div class="pd-features">
+        <article>
+          <h3>Playlists por prompt</h3>
+          <p>Descrição em linguagem natural vira playlist, com prévia editável antes de salvar.</p>
+        </article>
+        <article>
+          <h3>Para este momento</h3>
+          <p>Mix semanal e playlists diárias na tela inicial, baseados no seu histórico.</p>
+        </article>
+        <article>
+          <h3>Charts</h3>
+          <p>Ranking das músicas, artistas e álbuns mais ouvidos.</p>
+        </article>
+        <article>
+          <h3>Amigos por QR code</h3>
+          <p>Perfis públicos sincronizados pelo iCloud, sem precisar de cadastro.</p>
+        </article>
+        <article>
+          <h3>Cards para compartilhar</h3>
+          <p>Seus top artistas em cards prontos para as redes sociais.</p>
+        </article>
+        <article>
+          <h3>Onboarding de gosto</h3>
+          <p>Gêneros, artistas e momentos favoritos alimentam o perfil usado nas recomendações.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- MOMENTOS -->
+    <section class="pd-section">
+      <h2 class="pd-h2">Uma trilha para cada momento</h2>
+      <p class="pd-intro">
+        Pontos de partida para os momentos mais comuns do dia.
+      </p>
+
+      <div class="pd-moments">
+        <figure><img src="../img/groovefy/studying.jpg" alt="" loading="lazy" /><figcaption>Estudando</figcaption></figure>
+        <figure><img src="../img/groovefy/training.jpg" alt="" loading="lazy" /><figcaption>Treinando</figcaption></figure>
+        <figure><img src="../img/groovefy/driving.jpg" alt="" loading="lazy" /><figcaption>Dirigindo</figcaption></figure>
+        <figure><img src="../img/groovefy/working.jpg" alt="" loading="lazy" /><figcaption>Trabalhando</figcaption></figure>
+        <figure><img src="../img/groovefy/withfriends.jpg" alt="" loading="lazy" /><figcaption>Com os amigos</figcaption></figure>
+        <figure><img src="../img/groovefy/shower.jpg" alt="" loading="lazy" /><figcaption>No banho</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- PRÓXIMOS PASSOS -->
+    <section class="pd-section pd-split">
+      <h2>Próximos passos</h2>
+      <div class="pd-split-body">
+        <ul class="pd-list pd-list-lg">
+          <li>Mover a chamada à OpenAI para um proxy serverless, tirando a credencial do cliente e adicionando rate limiting.</li>
+          <li>Testes unitários do <code>DiscoveryEngine</code> com um catálogo mockado por protocolo, cobrindo cotas, exclusões e deduplicação.</li>
+          <li>Cache das respostas do catálogo para reduzir latência e chamadas repetidas entre gerações.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="pd-section pd-cta">
+      <h2>Experimente o Groovefy</h2>
+      <p>Grátis na App Store. Para tocar as músicas é preciso ter uma assinatura do Apple Music.</p>
+      <a
+        href="https://apps.apple.com/br/app/groovefy/id6834848003"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="pd-btn pd-btn-primary"
+      >
+        Baixe na App Store
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 João Roberto</p>
+  </footer>
+</body>
+</html>

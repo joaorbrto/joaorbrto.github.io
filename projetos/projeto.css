@@ -1,0 +1,1042 @@
+/* =========================
+   PÁGINA DE PROJETO (Saiba mais)
+   Reaproveita tokens de ../style.css
+========================= */
+
+a.logo {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.pd > section {
+  max-width: var(--container);
+  margin: 0 auto;
+}
+
+.pd-section {
+  padding-top: 96px;
+  padding-bottom: 0;
+}
+
+.pd-section:last-child {
+  padding-bottom: 120px;
+}
+
+/* ---------- HERO ---------- */
+
+.pd-hero {
+  padding-top: 48px;
+}
+
+.pd-back {
+  display: inline-block;
+  margin-bottom: 48px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.pd-back:hover {
+  color: var(--accent);
+}
+
+.pd-hero-grid {
+  display: grid;
+  grid-template-columns: 1fr minmax(300px, 560px);
+  gap: 64px;
+  align-items: center;
+}
+
+.pd-tag {
+  position: static;
+  display: inline-block;
+  background: var(--surface);
+  margin-bottom: 24px;
+}
+
+.pd-title {
+  line-height: 0;
+}
+
+.pd-logo {
+  width: 100%;
+  max-width: 340px;
+  height: auto;
+}
+
+.pd-slogan {
+  margin-top: 16px;
+  font-size: 20px;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.pd-lead {
+  margin-top: 16px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--muted);
+  max-width: 540px;
+}
+
+.pd-actions {
+  margin-top: 32px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.pd-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 24px;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: transform 0.15s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.pd-btn svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+.pd-btn-primary {
+  background: var(--accent);
+  color: #000;
+}
+
+.pd-btn-primary:hover {
+  transform: translateY(-2px);
+}
+
+.pd-hero-image {
+  background: var(--surface);
+  border-radius: 20px;
+  padding: 40px;
+}
+
+.pd-hero-image img {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+}
+
+/* ---------- FICHA ---------- */
+
+.pd-facts {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  padding: 32px 0;
+  border-top: 1px solid #333;
+  border-bottom: 1px solid #333;
+}
+
+.pd-facts dt {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.pd-facts dd {
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* ---------- BLOCOS TÍTULO + TEXTO ---------- */
+
+.pd-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: start;
+}
+
+.pd-split h2,
+.pd-h2,
+.pd-cta h2 {
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.pd-split-body p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.pd-split-body p + p {
+  margin-top: 16px;
+}
+
+.pd-split-body strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.pd-split-body .pd-big {
+  font-size: 26px;
+  line-height: 1.4;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.pd-stack {
+  margin-top: 32px;
+}
+
+.pd-intro {
+  margin-top: 16px;
+  font-size: 18px;
+  color: var(--muted);
+  max-width: 600px;
+  line-height: 1.5;
+}
+
+/* ---------- COMO FUNCIONA ---------- */
+
+.pd-steps {
+  list-style: none;
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.pd-steps li {
+  background: var(--surface);
+  border-radius: 20px;
+  padding: 32px;
+}
+
+.pd-step-num {
+  display: block;
+  font-size: 40px;
+  font-weight: 800;
+  color: var(--accent);
+  margin-bottom: 24px;
+}
+
+.pd-steps h3,
+.pd-features h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.pd-steps p,
+.pd-features p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+/* ---------- MOMENTOS ---------- */
+
+.pd-moments {
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.pd-moments figure {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  background: var(--surface);
+}
+
+.pd-moments img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.pd-moments figure:hover img {
+  transform: scale(1.04);
+}
+
+.pd-moments figcaption {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  background: #0a0a0a;
+  padding: 8px 16px;
+  border-radius: 100px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* ---------- FUNCIONALIDADES ---------- */
+
+.pd-features {
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: #333;
+  border: 1px solid #333;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.pd-features article {
+  background: var(--bg);
+  padding: 32px;
+}
+
+/* ---------- CTA ---------- */
+
+.pd-cta {
+  text-align: center;
+}
+
+.pd-cta p {
+  margin: 16px auto 32px;
+  font-size: 18px;
+  color: var(--muted);
+  max-width: 520px;
+  line-height: 1.5;
+}
+
+/* ---------- CÓDIGO INLINE ---------- */
+
+.pd code {
+  font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+  font-size: 0.88em;
+}
+
+.pd p code,
+.pd li code,
+.pd dd code,
+.pd h3 code {
+  background: #1f1f1f;
+  border: 1px solid #2c2c2c;
+  padding: 1px 6px;
+  border-radius: 6px;
+  color: var(--text);
+}
+
+.pd-lead strong {
+  color: var(--text);
+}
+
+/* ---------- NÚMEROS ---------- */
+
+.pd-stats {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.pd-stats li {
+  background: var(--surface);
+  border-radius: 20px;
+  padding: 28px;
+}
+
+.pd-stats strong {
+  display: block;
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--accent);
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+
+.pd-stats span {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* ---------- PIPELINE ---------- */
+
+.pd-flow {
+  list-style: none;
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  counter-reset: flow;
+}
+
+.pd-flow li {
+  position: relative;
+  background: var(--surface);
+  border-radius: 20px;
+  padding: 28px 24px;
+  border-top: 3px solid var(--accent);
+}
+
+.pd-flow li:not(:last-child)::after {
+  content: "→";
+  position: absolute;
+  right: -24px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--accent);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.pd-flow-k {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+
+.pd-flow h3 {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.pd-flow h3 code {
+  font-size: 14px;
+}
+
+.pd-flow p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.pd-flow b {
+  color: var(--text);
+}
+
+.pd-flow-out {
+  margin-top: 12px;
+}
+
+/* ---------- DECISÕES ---------- */
+
+.pd-decisions {
+  margin-top: 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+.pd-decision {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  gap: 48px;
+  align-items: start;
+  padding-top: 48px;
+  border-top: 1px solid #333;
+}
+
+.pd-decision h3 {
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 16px;
+}
+
+.pd-decision p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.pd-decision p + p {
+  margin-top: 12px;
+}
+
+.pd-decision strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.pd-code {
+  background: #0d0d0d;
+  border: 1px solid #262626;
+  border-radius: 16px;
+  padding: 24px;
+  overflow-x: auto;
+  font-size: 12.5px;
+  line-height: 1.7;
+  color: #e6e6e6;
+  tab-size: 2;
+}
+
+.pd-code code {
+  font-size: inherit;
+}
+
+.pd-code .k { color: #ff7ab2; }   /* keywords */
+.pd-code .t { color: #defe1c; }   /* tipos / atributos */
+.pd-code .s { color: #ff8170; }   /* strings */
+.pd-code .n { color: #d9c97c; }   /* números */
+.pd-code .c { color: #7f8c98; font-style: italic; } /* comentários */
+
+.pd-list {
+  list-style: none;
+  margin-top: 12px;
+}
+
+.pd-list li {
+  position: relative;
+  padding-left: 20px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.pd-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.pd-list strong {
+  color: var(--text);
+}
+
+.pd-list-lg li {
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+
+.pd-list-lg li::before {
+  top: 11px;
+}
+
+/* ---------- STACK ---------- */
+
+.pd-stack-table > div {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 24px;
+  padding: 16px 0;
+  border-bottom: 1px solid #333;
+}
+
+.pd-stack-table > div:first-child {
+  padding-top: 0;
+}
+
+.pd-stack-table dt {
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.pd-stack-table dd {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+/* ---------- MEU PAPEL ---------- */
+
+.pd-roles {
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.pd-role {
+  background: var(--surface);
+  border-radius: 20px;
+  padding: 32px;
+}
+
+.pd-role-tag {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #000;
+  background: var(--accent);
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 20px;
+}
+
+.pd-role h3 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.pd-role p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.pd-role strong,
+.pd-intro strong {
+  color: var(--text);
+}
+
+.pd-team {
+  list-style: none;
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  border-top: 1px solid #333;
+  border-bottom: 1px solid #333;
+}
+
+.pd-team li {
+  padding: 20px 16px 20px 0;
+}
+
+.pd-team strong {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.pd-team span {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.pd-team .is-me strong {
+  color: var(--accent);
+}
+
+/* ---------- MÉTODO ---------- */
+
+.pd-phases {
+  list-style: none;
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.pd-phases li {
+  border: 1px solid #333;
+  border-radius: 20px;
+  padding: 32px;
+}
+
+.pd-phase-k {
+  display: block;
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.pd-phases h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.pd-phases p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.pd-method {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 16px;
+}
+
+.pd-timeline,
+.pd-tools {
+  background: var(--surface);
+  border-radius: 20px;
+  padding: 32px;
+}
+
+.pd-timeline h3,
+.pd-tools h3 {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  margin-bottom: 20px;
+}
+
+.pd-timeline ul {
+  list-style: none;
+  position: relative;
+  padding-left: 20px;
+  border-left: 2px solid #333;
+}
+
+.pd-timeline li {
+  position: relative;
+  font-size: 15px;
+  color: var(--muted);
+  padding: 6px 0;
+}
+
+.pd-timeline li::before {
+  content: "";
+  position: absolute;
+  left: -26px;
+  top: 13px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.pd-timeline time {
+  display: inline-block;
+  min-width: 56px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.pd-tools dl > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid #2c2c2c;
+  font-size: 15px;
+}
+
+.pd-tools dl > div:last-child {
+  border-bottom: 0;
+}
+
+.pd-tools dt {
+  color: var(--muted);
+}
+
+.pd-tools dd {
+  font-weight: 600;
+  text-align: right;
+}
+
+/* ---------- PESQUISA → CÓDIGO ---------- */
+
+.pd-trace {
+  margin-top: 48px;
+  border: 1px solid #333;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.pd-trace-head,
+.pd-trace-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.pd-trace-head span {
+  padding: 16px 24px;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  background: var(--surface);
+}
+
+.pd-trace-row {
+  border-top: 1px solid #333;
+}
+
+.pd-trace-row p {
+  padding: 24px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.pd-trace-row p:first-child {
+  color: var(--text);
+  font-style: italic;
+}
+
+.pd-trace-row p + p {
+  border-left: 1px solid #333;
+}
+
+.pd-trace-row strong {
+  color: var(--text);
+}
+
+/* ---------- JOGO: TÍTULO, BOTÕES, SPRINTS, ELENCO ---------- */
+
+.pd-game-title {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.pd-game-title h1 {
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.pd-app-icon {
+  width: 88px;
+  height: 88px;
+  border-radius: 22px;
+  flex-shrink: 0;
+}
+
+.pd-btn-ghost {
+  border: 1px solid var(--accent);
+  color: var(--accent);
+}
+
+.pd-btn-ghost:hover {
+  background: var(--accent);
+  color: #000;
+}
+
+.pd-mine {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.pd-sprints {
+  margin-top: 16px;
+  border: 1px solid #333;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.pd-sprints-head,
+.pd-sprints-row {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+}
+
+.pd-sprints-head span {
+  padding: 14px 24px;
+  background: var(--surface);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+}
+
+.pd-sprints-row {
+  border-top: 1px solid #333;
+}
+
+.pd-sprints-row span {
+  padding: 16px 24px;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.pd-sprints-row strong {
+  display: inline-block;
+  min-width: 20px;
+  color: var(--text);
+}
+
+.pd-sprints-row .is-me {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.pd-cast {
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.pd-cast figure {
+  background: var(--surface);
+  border-radius: 20px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.pd-cast img {
+  width: 100%;
+  height: 140px;
+  object-fit: contain;
+}
+
+.pd-cast figcaption {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+/* ---------- RESPONSIVO ---------- */
+
+@media (max-width: 1000px) {
+  .pd > section {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .pd-hero-grid,
+  .pd-split {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .pd-facts {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .pd-steps,
+  .pd-features,
+  .pd-decision,
+  .pd-roles,
+  .pd-phases,
+  .pd-method {
+    grid-template-columns: 1fr;
+  }
+
+  .pd-decision {
+    gap: 24px;
+  }
+
+  .pd-stats,
+  .pd-flow {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .pd-team,
+  .pd-cast {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .pd-game-title h1 {
+    font-size: 34px;
+  }
+
+  .pd-trace-head {
+    display: none;
+  }
+
+  .pd-trace-row {
+    grid-template-columns: 1fr;
+  }
+
+  .pd-trace-row p + p {
+    border-left: 0;
+    padding-top: 0;
+  }
+
+  .pd-trace-row p[data-label]::before {
+    content: attr(data-label) ": ";
+    font-weight: 700;
+    color: var(--accent);
+    font-style: normal;
+  }
+
+
+
+  .pd-flow li:not(:last-child)::after {
+    display: none;
+  }
+
+  .pd-moments {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .pd-split h2,
+  .pd-h2,
+  .pd-cta h2 {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 560px) {
+  .pd-section {
+    padding-top: 72px;
+  }
+
+  .pd-hero-image {
+    padding: 20px;
+  }
+
+  .pd-facts,
+  .pd-stats,
+  .pd-flow,
+  .pd-team {
+    grid-template-columns: 1fr;
+  }
+
+  .pd-code {
+    font-size: 12px;
+    padding: 16px;
+  }
+
+  .pd-stack-table > div {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .pd-game-title {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pd-app-icon {
+    width: 72px;
+    height: 72px;
+  }
+
+  .pd-sprints-head span,
+  .pd-sprints-row span {
+    padding: 12px;
+    font-size: 13px;
+  }
+
+  .pd-split-body .pd-big {
+    font-size: 22px;
+  }
+}

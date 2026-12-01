@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Os Mistérios de Baba Yaga — João Roberto</title>
+  <meta
+    name="description"
+    content="Os Mistérios de Baba Yaga: jogo iOS em SpriteKit com mecânica orbital, 16 fases e interface em SwiftUI. Estudo de caso de processo, papéis e engenharia."
+  />
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="stylesheet" href="projeto.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a href="../index.html" class="logo">João Roberto</a>
+
+      <ul class="nav-links">
+        <li><a href="../index.html#projetos">Projetos</a></li>
+        <li class="desktop-only"><a href="../index.html#sobre">Sobre</a></li>
+        <li class="desktop-only"><a href="../index.html#habilidades">Habilidades</a></li>
+        <li class="desktop-only"><a href="../index.html#experiencia">Experiência</a></li>
+        <li><a href="../index.html#contato">Contato</a></li>
+        <li>
+          <a
+            href="https://drive.google.com/file/d/1GYJ-5lvi4R1u2M4M6CRhpkGlU-dkAgyd/view?usp=sharing"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Currículo
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="pd">
+    <!-- HERO -->
+    <section class="pd-hero">
+      <a href="../index.html#projetos" class="pd-back">← Voltar aos projetos</a>
+
+      <div class="pd-hero-grid">
+        <div class="pd-hero-text">
+          <span class="projeto-tag pd-tag">Jogo para iOS · Estudo de caso</span>
+
+          <div class="pd-game-title">
+            <img src="../img/babayaga/icon.png" alt="" class="pd-app-icon" />
+            <h1>Os Mistérios de Baba Yaga</h1>
+          </div>
+
+          <p class="pd-slogan">A magia da floresta te espera</p>
+
+          <p class="pd-lead">
+            Jogo casual inspirado no folclore eslavo. Os netos da bruxa
+            curandeira Baba Yaga orbitam pequenos planetas da floresta para
+            coletar ingredientes raros. <strong>Um toque inverte o sentido da
+            órbita</strong>, e esse é todo o controle para desviar de inimigos
+            e voltar para casa. Feito em SpriteKit, com a interface em SwiftUI.
+          </p>
+
+          <div class="pd-actions">
+            <a
+              href="https://apps.apple.com/br/app/os-mist%C3%A9rios-de-baba-yaga/id6745702574"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="pd-btn pd-btn-primary"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.65l.05-.03ZM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.1 1.76-.96 2.8 1.01.08 2.05-.52 2.68-1.28Z"/>
+              </svg>
+              Baixe na App Store
+            </a>
+            <a
+              href="https://github.com/Nhagss/babayaga"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="pd-btn pd-btn-ghost"
+            >
+              Código no GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="pd-hero-image">
+          <img src="../img/babayagathumb.png" alt="Telas do jogo Os Mistérios de Baba Yaga" />
+        </div>
+      </div>
+    </section>
+
+    <!-- NÚMEROS -->
+    <section class="pd-section">
+      <ul class="pd-stats">
+        <li><strong>~4 semanas</strong><span>do primeiro commit (22/04) à App Store (19/05/2025)</span></li>
+        <li><strong>16 fases</strong><span>com curva de dificuldade planejada no FigJam</span></li>
+        <li><strong>30 commits</strong><span>meus, entre gameplay em SpriteKit, interface e navegação</span></li>
+        <li><strong>5,0 ★</strong><span>de nota na App Store</span></li>
+      </ul>
+    </section>
+
+    <!-- FICHA TÉCNICA -->
+    <section class="pd-section">
+      <dl class="pd-facts">
+        <div>
+          <dt>Contexto</dt>
+          <dd>Challenge de jogos, Apple Developer Academy | IFCE. Publicado na App Store.</dd>
+        </div>
+        <div>
+          <dt>Meus papéis</dt>
+          <dd>Scrum Master, Product Owner e desenvolvedor iOS (gameplay e interface)</dd>
+        </div>
+        <div>
+          <dt>Plataformas</dt>
+          <dd>iOS / iPadOS 17.6+, macOS (Apple Silicon) e visionOS</dd>
+        </div>
+        <div>
+          <dt>Stack</dt>
+          <dd>Swift, SpriteKit, SwiftUI, Core Haptics, AVFAudio, Rive</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- MEU PAPEL -->
+    <section class="pd-section">
+      <h2 class="pd-h2">Meu papel</h2>
+      <p class="pd-intro">
+        O time de 5 pessoas fazia <strong>rodízio de papéis a cada sprint</strong>.
+        Passei por gestão, produto e desenvolvimento no mesmo projeto.
+      </p>
+
+      <div class="pd-roles">
+        <article class="pd-role">
+          <span class="pd-role-tag">Processo</span>
+          <h3>Scrum Master → Product Owner</h3>
+          <p>
+            Fui <strong>Scrum Master</strong> na sprint de planejamento,
+            quando o escopo e o calendário foram definidos, e
+            <strong>Product Owner</strong> na sprint de deploy. Como PO, priorizei
+            o que entrava na versão da App Store e o que ficava para depois.
+          </p>
+        </article>
+
+        <article class="pd-role">
+          <span class="pd-role-tag">Gameplay</span>
+          <h3>Mecânicas em SpriteKit</h3>
+          <p>
+            Atuei como dev do jogo como um todo. Implementei a
+            <strong>mecânica de coleta</strong> (contato físico → remoção do
+            ingrediente → contagem do que falta → liberação da volta para
+            casa), o <strong>sistema de personagens</strong> montados por partes
+            e o <strong>reinício de fase</strong> com limpeza dos ingredientes e
+            obstáculos da cena.
+          </p>
+        </article>
+
+        <article class="pd-role">
+          <span class="pd-role-tag">Interface &amp; experiência</span>
+          <h3>Do menu ao jogo</h3>
+          <p>
+            Construí a maior parte da camada SwiftUI (tela inicial, menu,
+            escolha de personagem, configurações e créditos), o
+            <strong>sistema de navegação</strong>, a ponte entre SwiftUI e
+            SpriteKit, a vibração com <strong>Core Haptics</strong> e os
+            controles de música e efeitos.
+          </p>
+        </article>
+      </div>
+
+      <div class="pd-sprints">
+        <div class="pd-sprints-head">
+          <span>Sprint</span><span>Scrum Master</span><span>Product Owner</span>
+        </div>
+        <div class="pd-sprints-row">
+          <span><strong>1</strong> Sprint Plan</span>
+          <span class="is-me">João Roberto</span>
+          <span>Yago Souza</span>
+        </div>
+        <div class="pd-sprints-row">
+          <span><strong>2</strong> PoC + Design</span>
+          <span>Daniel Oppelt</span>
+          <span>Melissa Guedes</span>
+        </div>
+        <div class="pd-sprints-row">
+          <span><strong>3</strong> Deploy</span>
+          <span>—</span>
+          <span class="is-me">João Roberto</span>
+        </div>
+      </div>
+
+      <ul class="pd-team">
+        <li><strong>Daniel Oppelt</strong><span>Dev · SM na sprint 2</span></li>
+        <li><strong>Honório Filho</strong><span>Dev · cenas e física</span></li>
+        <li class="is-me"><strong>João Roberto</strong><span>Dev (gameplay e interface) · SM · PO</span></li>
+        <li><strong>Melissa Guedes</strong><span>Dev · level design · PO na sprint 2</span></li>
+        <li><strong>Yago Souza</strong><span>Dev · mecânica orbital · PO na sprint 1</span></li>
+      </ul>
+    </section>
+
+    <!-- MÉTODO -->
+    <section class="pd-section">
+      <h2 class="pd-h2">Como trabalhamos</h2>
+      <p class="pd-intro">
+        <strong>Challenge Based Learning</strong> para chegar ao conceito e
+        <strong>Scrum em 3 sprints</strong> para sair da prova de conceito e
+        chegar à App Store em cerca de um mês.
+      </p>
+
+      <ol class="pd-phases">
+        <li>
+          <span class="pd-phase-k">Engage</span>
+          <h3>Pergunta e desafio</h3>
+          <p>
+            Big idea <em>Jogos</em>. Pergunta essencial: <em>como fazer jogos
+            viciantes para mobile?</em> Desafio: criar um jogo de
+            <strong>loop infinito</strong>, com sessões curtas e fácil de
+            aprender.
+          </p>
+        </li>
+        <li>
+          <span class="pd-phase-k">Investigate</span>
+          <h3>Referências e game design</h3>
+          <p>
+            Análise de jogos como Celeste, Gris, Old Man's Journey e Don't Starve Together, além
+            de moodboard e narrativa. A mecânica foi definida pelo loop
+            <em>meta → causa e efeito → recompensa</em>.
+          </p>
+        </li>
+        <li>
+          <span class="pd-phase-k">Act</span>
+          <h3>PoC → fases → loja</h3>
+          <p>
+            Prova de conceito do movimento orbital, low-fi, fluxo de usuário,
+            planejamento de telas, level design das 16 fases, TestFlight e
+            publicação, com plano de divulgação no campus e no Reddit.
+          </p>
+        </li>
+      </ol>
+
+      <div class="pd-method">
+        <div class="pd-timeline">
+          <h3>Linha do tempo (2025)</h3>
+          <ul>
+            <li><time>07/04</time>Início do challenge e da Sprint 1 (planejamento)</li>
+            <li><time>abr</time>PoC do movimento orbital e definição das mecânicas</li>
+            <li><time>29/04</time>Low-fi da tela inicial e componentes de interface</li>
+            <li><time>08/05</time>Arquitetura de cenas para gerar as fases</li>
+            <li><time>19/05</time>v0.5 publicada na App Store</li>
+            <li><time>22/05</time>v1.1: novas fases, Rasputin, morcego e seleção de fases</li>
+            <li><time>23/05</time>v1.2: localização e ajustes de conformidade</li>
+          </ul>
+        </div>
+
+        <div class="pd-tools">
+          <h3>Ferramentas e práticas</h3>
+          <dl>
+            <div><dt>Gestão do challenge</dt><dd>Notion</dd></div>
+            <div><dt>Kanban de design e game design</dt><dd>FigJam</dd></div>
+            <div><dt>Interface</dt><dd>Figma</dd></div>
+            <div><dt>Código</dt><dd>GitHub · branches feat/ e develop</dd></div>
+            <div><dt>Testes com usuários</dt><dd>TestFlight</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- GAME DESIGN -->
+    <section class="pd-section">
+      <h2 class="pd-h2">Do game design ao código</h2>
+      <p class="pd-intro">
+        As fases foram desenhadas no FigJam antes de qualquer cena existir,
+        com cada uma introduzindo uma coisa nova.
+      </p>
+
+      <div class="pd-trace">
+        <div class="pd-trace-head">
+          <span>Fases</span>
+          <span>O que muda</span>
+          <span>Como é construído</span>
+        </div>
+        <div class="pd-trace-row">
+          <p>1 – 3 · Tutorial</p>
+          <p data-label="O que muda">Um planeta e um ingrediente; depois, inimigos parados e o primeiro salto entre planetas.</p>
+          <p data-label="Como é construído"><code>PlanetController</code> + <code>addObstacle(angleInDegrees:)</code> em posições angulares fixas.</p>
+        </div>
+        <div class="pd-trace-row">
+          <p>4 – 10 · Exploração</p>
+          <p data-label="O que muda">Mais ingredientes por fase, vários planetas e ingredientes em movimento.</p>
+          <p data-label="Como é construído">Planetas encadeados com <code>PlanetController(parent:)</code> e escadas como portais.</p>
+        </div>
+        <div class="pd-trace-row">
+          <p>11 – 16 · Desafio</p>
+          <p data-label="O que muda">Até 10 planetas, morcegos orbitando com velocidade e direção próprias, e a fase final.</p>
+          <p data-label="Como é construído"><code>addMultipleEnemyBat</code> distribui N inimigos a cada 360°/N, com atraso e direção próprios.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DECISÕES -->
+    <section class="pd-section">
+      <h2 class="pd-h2">Decisões técnicas</h2>
+      <p class="pd-intro">
+        A engenharia do jogo. As partes marcadas foram implementadas por mim; o restante foi construído em conjunto pelo time.
+      </p>
+
+      <div class="pd-decisions">
+
+        <!-- 1 -->
+        <article class="pd-decision">
+          <div class="pd-decision-text">
+            <span class="pd-step-num">01</span>
+            <h3>Órbita com hierarquia de nós, não com trigonometria</h3>
+            <p>
+              Em vez de recalcular seno e cosseno a cada frame, o personagem é
+              filho de um <strong>nó âncora</strong> no centro do planeta. Girar
+              a âncora com uma <code>SKAction</code> infinita faz o personagem
+              orbitar de graça, e inverter a órbita é só trocar o sinal da
+              velocidade e espelhar o sprite.
+            </p>
+            <p>
+              A mesma ideia vale para ingredientes e inimigos, posicionados por
+              <strong>ângulo</strong> em vez de por coordenada. Assim o level
+              design fica legível: "espinho a 90°, morcego a 180°".
+            </p>
+          </div>
+<pre class="pd-code"><code><span class="c">// positioner → orbitAnchor → playerAnchor → player</span>
+positioner.addChild(orbitAnchor)
+orbitAnchor.addChild(playerAnchor)
+playerAnchor.addChild(playerNode)
+playerNode.position = <span class="t">CGPoint</span>(x: <span class="n">0</span>, y: <span class="n">120</span>)
+
+<span class="k">func</span> rotate(speed: <span class="t">CGFloat</span>) {
+  playerAnchor.removeAction(forKey: <span class="s">"rotation"</span>)
+  <span class="k">let</span> spin = <span class="t">SKAction</span>.rotate(byAngle: speed, duration: <span class="n">1</span>)
+  playerAnchor.run(.repeatForever(spin), withKey: <span class="s">"rotation"</span>)
+}
+
+<span class="k">func</span> reverseRotation() {
+  view.playerNode.xScale *= -<span class="n">1</span>   <span class="c">// espelha o sprite</span>
+  model.reverseDirection()
+  startRotation()
+}</code></pre>
+        </article>
+
+        <!-- 2 -->
+        <article class="pd-decision">
+          <div class="pd-decision-text">
+            <span class="pd-step-num">02</span>
+            <h3>Fases como grafo de planetas</h3>
+            <p>
+              Cada fase é uma cadeia de <code>PlanetController</code> ligados por
+              <code>parent</code>. Escadas são geradas automaticamente entre
+              filho e pai, e funcionam como portais. Ao tocar uma, a rotação
+              desacelera para dar tempo de reação, e o salto troca o planeta
+              ativo.
+            </p>
+            <p>
+              A câmera segue o planeta atual com <strong>interpolação linear
+              (lerp)</strong> a cada frame, o que deixa a transição suave sem
+              animações extras.
+            </p>
+          </div>
+<pre class="pd-code"><code><span class="k">let</span> planet1 = <span class="t">PlanetController</span>()
+<span class="k">let</span> planet2 = <span class="t">PlanetController</span>(parent: planet1)
+<span class="k">let</span> planet3 = <span class="t">PlanetController</span>(parent: planet2)
+<span class="c">// escadas criadas de cada filho para o pai</span>
+
+<span class="c">// câmera: lerp em direção ao planeta ativo</span>
+<span class="k">let</span> lerp: <span class="t">CGFloat</span> = <span class="n">0.1</span>
+cameraNode.position = <span class="t">CGPoint</span>(
+  x: cam.x + (target.x - cam.x) * lerp,
+  y: cam.y + (target.y - cam.y) * lerp
+)</code></pre>
+        </article>
+
+        <!-- 3 -->
+        <article class="pd-decision">
+          <div class="pd-decision-text">
+            <span class="pd-step-num">03</span>
+            <h3>Física com bitmasks e fases por herança</h3>
+            <p>
+              Colisões usam categorias em <strong>bitmask</strong> (jogador,
+              obstáculo, ingrediente, escada, espinho), e o contato é
+              identificado comparando o <em>par</em> de categorias, sem depender
+              de qual corpo é A ou B.
+            </p>
+            <p>
+              Toda a lógica comum (câmera, física, escadas, coleta) fica em
+              <code>GameSceneBase</code>. Cada fase só sobrescreve
+              <code>setupPlanets()</code> com seu layout, e o
+              <code>GameSceneManager</code> carrega a fase, mostra a transição e
+              salva o progresso.
+            </p>
+          </div>
+<pre class="pd-code"><code><span class="k">enum</span> <span class="t">PhysicsCategory</span> {
+  <span class="k">static let</span> player:     <span class="t">UInt32</span> = <span class="n">0x1</span> &lt;&lt; <span class="n">0</span>
+  <span class="k">static let</span> obstacle:   <span class="t">UInt32</span> = <span class="n">0x1</span> &lt;&lt; <span class="n">1</span>
+  <span class="k">static let</span> ingredient: <span class="t">UInt32</span> = <span class="n">0x1</span> &lt;&lt; <span class="n">2</span>
+  <span class="k">static let</span> stair:      <span class="t">UInt32</span> = <span class="n">0x1</span> &lt;&lt; <span class="n">3</span>
+}
+
+<span class="k">func</span> contactBetween(<span class="k">_</span> c: <span class="t">SKPhysicsContact</span>,
+                    <span class="k">_</span> a: <span class="t">UInt32</span>, <span class="k">_</span> b: <span class="t">UInt32</span>) -> <span class="t">Bool</span> {
+  <span class="t">Set</span>([c.bodyA.categoryBitMask,
+       c.bodyB.categoryBitMask]) == [a, b]
+}
+
+<span class="k">class</span> <span class="t">PhaseFourteenScene</span>: <span class="t">GameSceneBase</span> {
+  <span class="k">override func</span> setupPlanets() { … }
+}</code></pre>
+        </article>
+
+        <!-- 4 -->
+        <article class="pd-decision">
+          <div class="pd-decision-text">
+            <span class="pd-step-num">04</span>
+            <span class="pd-mine">Implementado por mim</span>
+            <h3>Coleta de ingredientes e condição de vitória</h3>
+            <p>
+              Quando o personagem encosta num ingrediente, o contato físico
+              identifica <strong>qual nó</strong> foi tocado, busca o
+              <code>IngredientController</code> correspondente no planeta ativo,
+              remove o nó da cena e o tira da lista de ingredientes ativos, com
+              efeito sonoro.
+            </p>
+            <p>
+              Um <code>guard</code> contra nós sem <code>parent</code> evita
+              <strong>coleta dupla</strong> quando a física dispara mais de um
+              contato no mesmo frame. O <code>GameSceneManager</code> soma o que
+              falta de cada ingrediente e só libera a fase quando tudo foi
+              coletado e o personagem volta para casa.
+            </p>
+          </div>
+<pre class="pd-code"><code><span class="k">private func</span> handleIngredientContact(<span class="k">_</span> c: <span class="t">SKPhysicsContact</span>) {
+  <span class="k">let</span> bodies = [c.bodyA, c.bodyB]
+  <span class="k">guard let</span> node = bodies.first(where: {
+    $0.categoryBitMask == <span class="t">PhysicsCategory</span>.ingredient
+  })?.node <span class="k">else</span> { <span class="k">return</span> }
+
+  <span class="k">let</span> planet = planetControllers[currentPlanetIndex]
+  <span class="k">if let</span> item = planet.view.ingredients
+       .first(where: { $0.view == node }) {
+    processCollectedIngredient(item, on: planet)
+    <span class="t">AudioManager</span>.shared.playEffect(named: <span class="s">"coleta"</span>)
+  }
+}
+
+<span class="k">private func</span> processCollectedIngredient(…) {
+  <span class="k">guard</span> ingredient.view.parent != <span class="k">nil else</span> { <span class="k">return</span> }
+  ingredient.collect()                <span class="c">// sai da cena</span>
+  planet.view.ingredients.removeAll { $0 === ingredient }
+}
+
+<span class="k">func</span> checkIngredients() {
+  <span class="k">let</span> remaining = ingredients.map(\.remaining).reduce(<span class="n">0</span>, +)
+  <span class="k">if</span> remaining == <span class="n">0</span> { canGoNextLevel = <span class="k">true</span> }
+}</code></pre>
+        </article>
+
+        <!-- 5 -->
+        <article class="pd-decision">
+          <div class="pd-decision-text">
+            <span class="pd-step-num">05</span>
+            <span class="pd-mine">Implementado por mim</span>
+            <h3>Navegação tipada e ponte SwiftUI ↔ SpriteKit</h3>
+            <p>
+              Toda a navegação passa por um <code>Router</code> com
+              <code>NavigationPath</code> e um enum <code>Hashable</code> de
+              destinos, resolvidos em um único
+              <code>navigationDestination</code>. Qualquer tela, inclusive de
+              dentro do jogo, navega sem conhecer as outras.
+            </p>
+            <p>
+              O jogo (um <code>UIViewController</code> com
+              <code>SKView</code>) entra no fluxo SwiftUI via
+              <code>UIViewControllerRepresentable</code>. Na escolha de
+              personagem, o <strong>mesmo nó do jogo</strong> é renderizado com
+              <code>UIViewRepresentable</code>, então a prévia é idêntica ao que
+              aparece na fase, sem duplicar arte nem animação.
+            </p>
+          </div>
+<pre class="pd-code"><code><span class="k">enum</span> <span class="t">Views</span>: <span class="t">Hashable</span> {
+  <span class="k">case</span> GameViewController, InitialScreen, LevelsView
+  <span class="k">case</span> SettingsView, ChooseCharacter
+}
+
+<span class="k">final class</span> <span class="t">Router</span>: <span class="t">ObservableObject</span> {
+  <span class="k">static let</span> shared = <span class="t">Router</span>()
+  <span class="t">@Published</span> <span class="k">var</span> path = <span class="t">NavigationPath</span>()
+  <span class="k">func</span> goToLevelsView() { path.append(<span class="t">Views</span>.LevelsView) }
+  <span class="k">func</span> backToMenu()     { path = .init() }
+}
+
+<span class="k">struct</span> <span class="t">PlayerSpriteView</span>: <span class="t">UIViewRepresentable</span> {
+  <span class="k">let</span> skin: <span class="t">CharacterSkin</span>
+  <span class="k">func</span> makeUIView(context: <span class="t">Context</span>) -> <span class="t">SKView</span> {
+    <span class="k">let</span> scene = <span class="t">SKScene</span>(size: .init(width: <span class="n">250</span>, height: <span class="n">250</span>))
+    scene.addChild(<span class="t">PlayerView</span>(skin: skin)) <span class="c">// nó do jogo</span>
+    …
+  }
+}</code></pre>
+        </article>
+
+        <!-- 6 -->
+        <article class="pd-decision">
+          <div class="pd-decision-text">
+            <span class="pd-step-num">06</span>
+            <span class="pd-mine">Implementado por mim</span>
+            <h3>Personagens modulares e feedback sensorial</h3>
+            <p>
+              O personagem é montado por partes (cabeça, tronco, braços e pés),
+              e cada skin é um <code>case</code> de enum que aponta para seus
+              assets. Adicionar o Rasputin na v1.1 foi
+              <strong>um case novo</strong>, sem mexer em animação ou física.
+              A escolha fica salva e é lida por cada fase.
+            </p>
+            <p>
+              Para o feedback, usei <strong>Core Haptics</strong> com checagem
+              de suporte do hardware e da preferência do usuário. Um
+              <code>SettingsManager</code> observável liga e desliga a trilha em
+              tempo real via <code>didSet</code>.
+            </p>
+          </div>
+<pre class="pd-code"><code><span class="k">enum</span> <span class="t">CharacterSkin</span>: <span class="t">String</span>, <span class="t">CaseIterable</span> {
+  <span class="k">case</span> morgana, rasputin
+  <span class="k">var</span> imageAssets: (head: <span class="t">String</span>, torso: <span class="t">String</span>, …) { … }
+}
+
+<span class="k">final class</span> <span class="t">SettingsManager</span>: <span class="t">ObservableObject</span> {
+  <span class="t">@Published</span> <span class="k">var</span> isMusicEnabled = <span class="k">true</span> {
+    <span class="k">didSet</span> {
+      isMusicEnabled
+        ? <span class="t">AudioManager</span>.shared.playSound(named: <span class="s">"temaPrincipal"</span>)
+        : <span class="t">AudioManager</span>.shared.stopSound()
+    }
+  }
+  <span class="t">@Published</span> <span class="k">var</span> isHapticsEnabled = <span class="k">true</span>
+}
+
+<span class="k">guard</span> <span class="t">CHHapticEngine</span>.capabilitiesForHardware().supportsHaptics,
+      <span class="t">SettingsManager</span>.shared.isHapticsEnabled <span class="k">else</span> { <span class="k">return</span> }</code></pre>
+        </article>
+      </div>
+    </section>
+
+    <!-- ELENCO -->
+    <section class="pd-section">
+      <h2 class="pd-h2">Personagens, ingredientes e ameaças</h2>
+      <p class="pd-intro">Arte desenhada à mão pelo time, inspirada em folclore.</p>
+
+      <div class="pd-cast">
+        <figure><img src="../img/babayaga/morgana.svg" alt="" loading="lazy" /><figcaption>Morgana</figcaption></figure>
+        <figure><img src="../img/babayaga/rasputin.svg" alt="" loading="lazy" /><figcaption>Rasputin</figcaption></figure>
+        <figure><img src="../img/babayaga/olhoDeTritao.png" alt="" loading="lazy" /><figcaption>Olho de tritão</figcaption></figure>
+        <figure><img src="../img/babayaga/asa.png" alt="" loading="lazy" /><figcaption>Asa de morcego</figcaption></figure>
+        <figure><img src="../img/babayaga/po.png" alt="" loading="lazy" /><figcaption>Pó de fada</figcaption></figure>
+        <figure><img src="../img/babayaga/morcego.svg" alt="" loading="lazy" /><figcaption>Morcego</figcaption></figure>
+        <figure><img src="../img/babayaga/espinho.svg" alt="" loading="lazy" /><figcaption>Espinho</figcaption></figure>
+        <figure><img src="../img/babayaga/portal.svg" alt="" loading="lazy" /><figcaption>Portal</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section class="pd-section pd-split">
+      <h2>Stack</h2>
+      <div class="pd-split-body">
+        <dl class="pd-stack-table">
+          <div><dt>Jogo</dt><dd>SpriteKit · física com bitmasks · <code>SKAction</code> · <code>SKCameraNode</code></dd></div>
+          <div><dt>Interface</dt><dd>SwiftUI · <code>NavigationStack</code> · UIKit via Representables</dd></div>
+          <div><dt>Arquitetura</dt><dd>MVC por entidade (Model / View / Controller) · cena base por herança</dd></div>
+          <div><dt>Feedback</dt><dd>Core Haptics · AVFAudio · animações Rive</dd></div>
+          <div><dt>Dados</dt><dd>UserDefaults para progresso, fases liberadas e skin</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- PRÓXIMOS PASSOS -->
+    <section class="pd-section pd-split">
+      <h2>O que eu faria diferente</h2>
+      <div class="pd-split-body">
+        <ul class="pd-list pd-list-lg">
+          <li>Descrever as fases em dados (JSON ou plist) em vez de uma classe por fase, para que o level design não exija recompilar.</li>
+          <li>Injetar <code>Router</code> e <code>SettingsManager</code> pelo ambiente do SwiftUI em vez de singletons, o que facilita testes e previews.</li>
+          <li>Centralizar o Core Haptics num serviço único, já que hoje cada tela prepara a própria engine.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="pd-section pd-cta">
+      <h2>Jogue Baba Yaga</h2>
+      <p>Grátis na App Store, para iPhone, iPad, Mac e Apple Vision.</p>
+      <a
+        href="https://apps.apple.com/br/app/os-mist%C3%A9rios-de-baba-yaga/id6745702574"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="pd-btn pd-btn-primary"
+      >
+        Baixe na App Store
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 João Roberto</p>
+  </footer>
+</body>
+</html>
