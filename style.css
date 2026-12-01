@@ -734,3 +734,56 @@ main > section {
   width: 68%;
   border-radius: 0 !important;
 }
+
+/* =========================
+   HABILIDADES EM GRUPOS / LINKS DE EXPERIÊNCIA
+========================= */
+
+.skills-group {
+  max-width: 520px;
+  margin-bottom: 28px;
+}
+
+.skills-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+.experience-link {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--accent);
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.experience-link:hover {
+  text-decoration: underline;
+}
+
+#voluntariado {
+  padding-top: 40px;
+}
+
+.experience-header {
+  gap: 16px;
+}
+
+.experience-header .date {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+@media (max-width: 560px) {
+  .experience-header {
+    flex-direction: column;
+    gap: 4px;
+  }
+}
