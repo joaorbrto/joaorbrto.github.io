@@ -719,7 +719,7 @@ a.logo {
 
 .pd-timeline time {
   display: inline-block;
-  min-width: 56px;
+  min-width: 76px;
   font-weight: 700;
   color: var(--text);
 }
@@ -912,6 +912,326 @@ a.logo {
   color: var(--muted);
 }
 
+/* ---------- TELAS (prints) ---------- */
+
+.pd-screens {
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+}
+
+.pd-screens img {
+  width: 100%;
+  display: block;
+  border-radius: 20px;
+}
+
+/* ---------- HOMERO ---------- */
+
+.pd-logo-homero {
+  max-width: 260px;
+}
+
+.pd-homero-hero {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  align-items: end;
+  background: linear-gradient(160deg, #1f2a6b 0%, #121212 100%);
+}
+
+.pd-homero-hero img {
+  width: 100%;
+  height: auto;
+  border-radius: 0;
+}
+
+.pd-actions-center {
+  justify-content: center;
+}
+
+/* ---------- INTEGRA ---------- */
+
+.pd-plain-title {
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.pd-note {
+  margin-top: 20px;
+  padding: 12px 16px;
+  border-left: 3px solid var(--accent);
+  background: var(--surface);
+  border-radius: 0 12px 12px 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--muted);
+  max-width: 540px;
+}
+
+.pd-integra-hero {
+  background: #f4f6f2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16 / 10;
+}
+
+.pd-integra-hero img {
+  width: 70%;
+  border-radius: 0;
+}
+
+.pd-seq {
+  list-style: none;
+  background: #0d0d0d;
+  border: 1px solid #262626;
+  border-radius: 16px;
+  padding: 12px 24px;
+}
+
+.pd-seq li {
+  position: relative;
+  padding: 12px 0 12px 40px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.pd-seq li + li {
+  border-top: 1px solid #222;
+}
+
+.pd-seq li span {
+  position: absolute;
+  left: 0;
+  top: 11px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent);
+  color: #000;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.pd-seq em {
+  color: var(--text);
+}
+
+.pd-roles-table {
+  background: #0d0d0d;
+  border: 1px solid #262626;
+  border-radius: 16px;
+  padding: 8px 24px;
+}
+
+.pd-roles-table > div {
+  padding: 16px 0;
+}
+
+.pd-roles-table > div + div {
+  border-top: 1px solid #222;
+}
+
+.pd-roles-table dt {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+.pd-roles-table dd {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.pd-swatch {
+  background: #0d0d0d;
+  border: 1px solid #262626;
+  border-radius: 16px;
+  padding: 8px 24px;
+}
+
+.pd-swatch-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0;
+}
+
+.pd-swatch-row + .pd-swatch-row {
+  border-top: 1px solid #222;
+}
+
+.pd-swatch-row strong {
+  display: block;
+  font-size: 15px;
+}
+
+.pd-swatch-row small {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.pd-swatch-chip {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+}
+
+.pd-swatch-split {
+  background: linear-gradient(135deg, #ffffff 50%, #1c1c1e 50%);
+  border: 1px solid #333;
+}
+
+.pd-swatch-tabs {
+  background: var(--surface);
+  border: 1px solid var(--accent);
+  color: var(--accent);
+}
+
+/* ---------- PRODUTO / CRÉDITOS ---------- */
+
+.pd-before-after {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.pd-before-after > div {
+  background: var(--surface);
+  border-radius: 20px;
+  padding: 28px 32px;
+}
+
+.pd-before-after > div:last-child {
+  border: 1px solid var(--accent);
+}
+
+.pd-ba-k {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.pd-stats-3 {
+  margin-top: 16px;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.pd-stats-3 strong {
+  font-size: 28px;
+}
+
+.pd-fineprint {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #8a8a8a;
+}
+
+.pd-credit {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 32px;
+  border-radius: 20px;
+  border: 1px solid #333;
+  background: var(--surface);
+}
+
+.pd-credit-text {
+  max-width: 720px;
+}
+
+.pd-credit h3 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.pd-credit p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.pd-credit p + p {
+  margin-top: 12px;
+}
+
+.pd-credit strong {
+  color: var(--text);
+}
+
+.pd-credit .pd-btn {
+  flex-shrink: 0;
+}
+
+.pd-credit-compact {
+  margin-top: 16px;
+  align-items: center;
+  padding: 24px 32px;
+}
+
+.pd-pair {
+  margin-top: 40px;
+  border: 1px solid #333;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.pd-pair-head,
+.pd-pair-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.pd-pair-head span {
+  padding: 16px 24px;
+  background: var(--surface);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+}
+
+.pd-pair-row {
+  border-top: 1px solid #333;
+}
+
+.pd-pair-row p {
+  padding: 20px 24px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.pd-pair-row p + p {
+  border-left: 1px solid #333;
+  color: var(--text);
+}
+
 /* ---------- RESPONSIVO ---------- */
 
 @media (max-width: 1000px) {
@@ -953,12 +1273,55 @@ a.logo {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .pd-game-title h1 {
+  .pd-screens {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 46%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 8px;
+  }
+
+  .pd-screens img {
+    scroll-snap-align: start;
+  }
+
+  .pd-game-title h1,
+  .pd-plain-title {
     font-size: 34px;
   }
 
-  .pd-trace-head {
+  .pd-trace-head,
+  .pd-pair-head {
     display: none;
+  }
+
+  .pd-before-after,
+  .pd-stats-3,
+  .pd-pair-row {
+    grid-template-columns: 1fr;
+  }
+
+  .pd-pair-row p + p {
+    border-left: 0;
+    padding-top: 0;
+  }
+
+  .pd-pair-row p:first-child::before {
+    content: "Design: ";
+    font-weight: 700;
+    color: var(--accent);
+  }
+
+  .pd-pair-row p + p::before {
+    content: "Código: ";
+    font-weight: 700;
+    color: var(--accent);
+  }
+
+  .pd-credit {
+    flex-direction: column;
+    align-items: flex-start;
   }
 
   .pd-trace-row {

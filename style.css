@@ -681,3 +681,56 @@ main > section {
   font-size: 14px;
   color: var(--muted);
 }
+
+/* =========================
+   THUMB HOMERO (composição em HTML)
+========================= */
+
+.projeto-image-homero .homero-thumb {
+  aspect-ratio: 490 / 351;
+  border-radius: 12px;
+  background: linear-gradient(160deg, #24317a 0%, #0f1330 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8%;
+  padding: 8%;
+}
+
+.homero-thumb-logo {
+  width: 52%;
+  height: auto;
+  border-radius: 0 !important;
+}
+
+.homero-thumb-mascots {
+  display: flex;
+  justify-content: center;
+  gap: 6%;
+  width: 80%;
+}
+
+.homero-thumb-mascots img {
+  width: 28%;
+  height: auto;
+  border-radius: 0 !important;
+}
+
+/* =========================
+   THUMB INTEGRA
+========================= */
+
+.integra-thumb {
+  aspect-ratio: 490 / 351;
+  border-radius: 12px;
+  background: #f4f6f2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.integra-thumb img {
+  width: 68%;
+  border-radius: 0 !important;
+}

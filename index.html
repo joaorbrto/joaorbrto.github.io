@@ -106,13 +106,12 @@
 
   <div class="projetos-lista">
 
-
-    <!-- CARD DE PROJETO -->
     <article class="projeto-card">
   <div class="projeto-image">
     <span class="projeto-tag">Aplicativo iOS</span>
     <img src= img/groovefythumb.png alt="Groovefy">
   </div>
+
 
   <div class="projeto-content">
     <h3>Groovefy</h3>
@@ -150,6 +149,142 @@
 </article>
 
 <article class="projeto-card reverse">
+  <div class="projeto-image">
+    <span class="projeto-tag">App mobile · Flutter</span>
+    <div class="integra-thumb">
+      <img src="img/integra/logo.svg" alt="Integra Pronatec" />
+    </div>
+  </div>
+
+
+  <div class="projeto-content">
+    <h3>Monitor Pronatec</h3>
+
+    <p class="projeto-descricao">
+      Versão Android e iOS do Monitor Pronatec, plataforma da SETEC/MEC com o
+      IFCE que centraliza o acompanhamento de pactuações, turmas, matrículas e
+      repasses do programa, antes feito em planilhas e sistemas separados. Usa o mesmo backend
+      e o mesmo login Keycloak do sistema web (OIDC com PKCE), mostra telas
+      conforme o perfil de acesso e segue as Human Interface Guidelines.
+    </p>
+
+    <div class="projeto-divider"></div>
+
+    <div class="projeto-info">
+      <span class="label">Tecnologias</span>
+      <span class="value">
+        Flutter, Dart, Dio, Keycloak (OIDC + PKCE), Cupertino
+      </span>
+    </div>
+
+    <div class="projeto-divider"></div>
+
+    <div class="projeto-links">
+      <a href="projetos/integra.html">Saiba mais</a>
+    </div>
+  </div>
+</article>
+
+<article class="projeto-card">
+
+  <div class="projeto-image projeto-image-homero">
+    <span class="projeto-tag">Aplicativo iOS · Residência</span>
+    <div class="homero-thumb">
+      <img src="img/homero/logo-white.svg" alt="Homero" class="homero-thumb-logo" />
+      <div class="homero-thumb-mascots">
+        <img src="img/homero/happy.svg" alt="" />
+        <img src="img/homero/approved.svg" alt="" />
+        <img src="img/homero/attention.svg" alt="" />
+      </div>
+    </div>
+  </div>
+
+  <div class="projeto-content">
+    <h3>Homero</h3>
+
+    <p class="projeto-descricao">
+      Plataforma de ensino adaptativo com IA, em produção na App Store. Na
+      Apple Developer Residency, construí fundações do Design System
+      (tipografia, tokens, botões e sombras), migrei ViewModels para Swift 6 e
+      Observation e entreguei fluxos como onboarding, recuperação de senha,
+      edição de perfil e o editor do fórum.
+    </p>
+
+    <div class="projeto-divider"></div>
+
+    <div class="projeto-info">
+      <span class="label">Tecnologias</span>
+      <span class="value">
+        SwiftUI, Observation, Swift 6, SPM, Tuist, fastlane, VisionKit
+      </span>
+    </div>
+
+    <div class="projeto-divider"></div>
+
+    <div class="projeto-links">
+      <a href="projetos/homero.html">Saiba mais</a>
+      <a
+        href="https://apps.apple.com/br/app/homero-ensino-adaptativo/id6756664503"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Baixe na App Store
+      </a>
+    </div>
+  </div>
+</article>
+
+<article class="projeto-card reverse">
+  <div class="projeto-image">
+    <span class="projeto-tag">Aplicativo iOS · Projeto solo</span>
+    <img
+      src="img/trendfinderthumb.jpg"
+      alt="Trend Finder — reconhecimento de música e trends do TikTok e Instagram"
+    />
+  </div>
+
+
+  <div class="projeto-content">
+    <h3>Trend Finder</h3>
+
+    <p class="projeto-descricao">
+      Tocou uma música que você não conhece? O Trend Finder reconhece o som,
+      mostra as trends do TikTok e do Instagram que usam essa música e deixa
+      você gravar o seu vídeo na hora, com a música tocando como guia.
+      Desenvolvido sozinho em 2026, do produto ao material da App Store.
+    </p>
+
+    <div class="projeto-divider"></div>
+
+    <div class="projeto-info">
+      <span class="label">Tecnologias</span>
+      <span class="value">
+        SwiftUI, ShazamKit, MusicKit, AVFoundation, WebKit
+      </span>
+    </div>
+
+    <div class="projeto-divider"></div>
+
+    <div class="projeto-links">
+      <a href="projetos/trendfinder.html">Saiba mais</a>
+      <a
+        href="https://github.com/joaorbrto/TrendFinder"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Ver no GitHub
+      </a>
+    </div>
+  </div>
+</article>
+
+<article class="projeto-card">
+
+  <div class="projeto-image">
+    <span class="projeto-tag">Jogo para iOS</span>
+    <img src= img/babayagathumb.png alt="Os Mistérios de Baba Yaga">
+  </div>
+
   <div class="projeto-content">
     <h3>Os Mistérios de Baba Yaga</h3>
 
@@ -181,50 +316,6 @@
       >
         Baixe na App Store
       </a>
-    </div>
-  </div>
-
-  <div class="projeto-image">
-    <span class="projeto-tag">Jogo para iOS</span>
-    <img src= img/babayagathumb.png alt="Os Mistérios de Baba Yaga">
-  </div>
-</article>
-
-<article class="projeto-card">
-  <!-- IMAGEM -->
-  <div class="projeto-image">
-    <span class="projeto-tag">Aplicativo iOS</span>
-
-    <img
-      src= img/catchitthumb.png
-      alt="Catch it! — aplicativo de reconhecimento animal"
-    />
-  </div>
-
-  <!-- CONTEÚDO -->
-  <div class="projeto-content">
-    <h3>Catch it!</h3>
-
-    <p class="projeto-descricao">
-      Aplicativo que transforma cada encontro com a vida animal em uma experiência
-      interativa e memorável. Com tecnologia de reconhecimento em tempo real,
-      basta apontar a câmera para o animal e salvar a foto em seu catálogo pessoal.
-    </p>
-
-    <div class="projeto-divider"></div>
-
-    <div class="projeto-info">
-      <span class="label">Tecnologias</span>
-      <span class="value">
-        SwiftUI, CreateML, CoreML, SwiftData, Gemini API
-      </span>
-    </div>
-
-    <div class="projeto-divider"></div>
-
-    <div class="projeto-links">
-      <a href="#">Saiba mais</a>
-      <a href="#">Baixe na App Store</a>
     </div>
   </div>
 </article>

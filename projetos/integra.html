@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monitor Pronatec Mobile — João Roberto</title>
+  <meta
+    name="description"
+    content="Monitor Pronatec Mobile: versão mobile em Flutter do Monitor Pronatec (IFCE), com login OIDC + PKCE no Keycloak, telas por perfil de acesso e design seguindo as Human Interface Guidelines."
+  />
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="stylesheet" href="projeto.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a href="../index.html" class="logo">João Roberto</a>
+
+      <ul class="nav-links">
+        <li><a href="../index.html#projetos">Projetos</a></li>
+        <li class="desktop-only"><a href="../index.html#sobre">Sobre</a></li>
+        <li class="desktop-only"><a href="../index.html#habilidades">Habilidades</a></li>
+        <li class="desktop-only"><a href="../index.html#experiencia">Experiência</a></li>
+        <li><a href="../index.html#contato">Contato</a></li>
+        <li>
+          <a
+            href="https://drive.google.com/file/d/1GYJ-5lvi4R1u2M4M6CRhpkGlU-dkAgyd/view?usp=sharing"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Currículo
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="pd">
+    <!-- HERO -->
+    <section class="pd-hero">
+      <a href="../index.html#projetos" class="pd-back">← Voltar aos projetos</a>
+
+      <div class="pd-hero-grid">
+        <div class="pd-hero-text">
+          <span class="projeto-tag pd-tag">App mobile · Flutter · IFCE · 2026</span>
+
+          <h1 class="pd-plain-title">Monitor Pronatec</h1>
+
+          <p class="pd-slogan">Versão mobile para Android e iOS</p>
+
+          <p class="pd-lead">
+            Versão mobile, para Android e iOS, do <strong>Monitor
+            Pronatec</strong>, a plataforma da SETEC/MEC em parceria com o IFCE
+            que acompanha os recursos e as ofertas do programa: pactuações,
+            turmas, matrículas, repasses e TEDs. O app usa o
+            <strong>mesmo backend e o mesmo login (Keycloak)</strong> do sistema
+            web, sem nenhuma mudança no servidor, e mostra a cada pessoa só as
+            telas do seu perfil de acesso.
+          </p>
+
+          <p class="pd-note">
+            Repositório privado do IFCE: por isso esta página descreve as
+            decisões técnicas sem reproduzir o código.
+          </p>
+        </div>
+
+        <div class="pd-hero-image pd-integra-hero">
+          <img src="../img/integra/logo.svg" alt="Integra Pronatec" />
+        </div>
+      </div>
+    </section>
+
+    <!-- NÚMEROS -->
+    <section class="pd-section">
+      <ul class="pd-stats">
+        <li><strong>1 semana</strong><span>do primeiro commit ao build no TestFlight</span></li>
+        <li><strong>2 plataformas</strong><span>Android e iOS a partir de um único código em Flutter</span></li>
+        <li><strong>4 perfis</strong><span>de acesso, cada um com suas abas e permissões</span></li>
+        <li><strong>~5,9 mil</strong><span>linhas de Dart, desenvolvidas por mim</span></li>
+      </ul>
+    </section>
+
+    <!-- FICHA TÉCNICA -->
+    <section class="pd-section">
+      <dl class="pd-facts">
+        <div>
+          <dt>Contexto</dt>
+          <dd>Sistema institucional do IFCE para o acompanhamento do Pronatec</dd>
+        </div>
+        <div>
+          <dt>Meu papel</dt>
+          <dd>Desenvolvimento completo do app: arquitetura, autenticação, interface e entrega</dd>
+        </div>
+        <div>
+          <dt>Plataformas</dt>
+          <dd>Android (APK) e iOS (TestFlight)</dd>
+        </div>
+        <div>
+          <dt>Stack</dt>
+          <dd>Flutter, Dart, Cupertino, Dio, Provider, Keycloak (OIDC)</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- O PRODUTO -->
+    <section class="pd-section">
+      <h2 class="pd-h2">O produto</h2>
+      <p class="pd-intro">
+        O Pronatec financia cursos técnicos e de qualificação pelo país. O
+        Monitor Pronatec nasceu dentro do projeto <strong>Integra
+        Pronatec</strong> para dar a gestores e equipes técnicas uma visão única
+        de onde está o dinheiro e como estão as ofertas.
+      </p>
+
+      <div class="pd-before-after">
+        <div>
+          <span class="pd-ba-k">Antes</span>
+          <ul class="pd-list">
+            <li>Informações espalhadas em sistemas diferentes</li>
+            <li>Comparação manual de planilhas para validar turmas e matrículas</li>
+            <li>Difícil comparar o previsto com o executado e acompanhar o orçamento</li>
+          </ul>
+        </div>
+        <div>
+          <span class="pd-ba-k">Com o Monitor</span>
+          <ul class="pd-list">
+            <li>Dados centralizados num só sistema</li>
+            <li>Análises e documentos gerados automaticamente</li>
+            <li>Indicadores e dashboards orçamentários para quem acompanha os recursos</li>
+          </ul>
+        </div>
+      </div>
+
+      <ul class="pd-stats pd-stats-3">
+        <li><strong>70+ TEDs</strong><span>analisados com apoio do sistema, segundo a apresentação institucional do projeto</span></li>
+        <li><strong>Auditoria em camadas</strong><span>da visão de turmas até cada matrícula e suas regras de validação</span></li>
+        <li><strong>Perfis distintos</strong><span>instituição, gestão, execução e RCO, cada um com seu recorte</span></li>
+      </ul>
+      <p class="pd-fineprint">Os números são do produto como um todo, construído por várias equipes.</p>
+    </section>
+
+    <!-- DESAFIO -->
+    <section class="pd-section pd-split">
+      <h2>O desafio</h2>
+      <div class="pd-split-body">
+        <p class="pd-big">
+          Levar um sistema web de gestão para o celular sem tocar no backend nem
+          na configuração de login.
+        </p>
+        <p>
+          O Monitor Pronatec já existia na web, com um backend próprio, login
+          centralizado no Keycloak e um menu que muda conforme o perfil do
+          usuário. O app precisava <strong>consumir exatamente a mesma
+          API</strong>, aceitar o <strong>mesmo usuário e senha</strong> e
+          respeitar as <strong>mesmas regras de acesso</strong>, tudo isso
+          entregue rápido e pronto para teste em aparelhos reais.
+        </p>
+      </div>
+    </section>
+
+    <!-- ARQUITETURA -->
+    <section class="pd-section">
+      <h2 class="pd-h2">Arquitetura</h2>
+      <p class="pd-intro">
+        Camadas separadas por responsabilidade: configuração, núcleo
+        (autenticação, HTTP e repositório), modelos, tema, widgets reutilizáveis
+        e telas por módulo.
+      </p>
+
+      <ol class="pd-flow">
+        <li>
+          <span class="pd-flow-k">Login</span>
+          <h3><code>AuthService</code></h3>
+          <p>OIDC com Authorization Code + <b>PKCE</b> no Keycloak, dentro de uma WebView. Os tokens ficam no armazenamento seguro do aparelho.</p>
+        </li>
+        <li>
+          <span class="pd-flow-k">Rede</span>
+          <h3><code>ApiClient</code></h3>
+          <p>Dio com interceptor que injeta o token, <b>renova a sessão no 401</b> e traduz erros de rede em mensagens claras.</p>
+        </li>
+        <li>
+          <span class="pd-flow-k">Dados</span>
+          <h3><code>Repository</code></h3>
+          <p>Um ponto único para os endpoints do backend, convertendo as respostas em modelos tipados dos DTOs.</p>
+        </li>
+        <li>
+          <span class="pd-flow-k">Telas</span>
+          <h3>Abas por perfil</h3>
+          <p>Os papéis do usuário vêm do <b>JWT</b> e definem quais módulos aparecem: instituição, gestão, execução ou TEDs.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- DECISÕES -->
+    <section class="pd-section">
+      <h2 class="pd-h2">Decisões técnicas</h2>
+      <p class="pd-intro">Os problemas que mais exigiram engenharia.</p>
+
+      <div class="pd-decisions">
+
+        <!-- 1 -->
+        <article class="pd-decision">
+          <div class="pd-decision-text">
+            <span class="pd-step-num">01</span>
+            <h3>Login seguro sem cadastrar nada novo no Keycloak</h3>
+            <p>
+              Apps mobile normalmente precisam de um <em>redirect URI</em>
+              próprio registrado no provedor de identidade, o que exigiria mexer
+              na configuração do servidor. Em vez disso, o app usa como retorno
+              um <strong>endereço do próprio site</strong>, que o client web já
+              aceita, e <strong>intercepta essa navegação na WebView</strong>
+              antes de a página carregar, extraindo o código de autorização.
+            </p>
+            <p>
+              O fluxo usa <strong>PKCE com SHA-256</strong>, então o código
+              interceptado não serve sem o segredo gerado no aparelho. Ao sair, a
+              sessão é encerrada no Keycloak e no backend.
+            </p>
+          </div>
+          <ol class="pd-seq">
+            <li><span>1</span>App gera um <em>code verifier</em> aleatório e o desafio S256</li>
+            <li><span>2</span>WebView abre a página de login do Keycloak</li>
+            <li><span>3</span>Usuário entra com o mesmo login do sistema web</li>
+            <li><span>4</span>Keycloak redireciona para o callback do site</li>
+            <li><span>5</span>App bloqueia essa navegação e lê o <em>code</em></li>
+            <li><span>6</span>Troca <em>code</em> + <em>verifier</em> pelos tokens</li>
+            <li><span>7</span>Refresh token vai para o armazenamento seguro</li>
+          </ol>
+        </article>
+
+        <!-- 2 -->
+        <article class="pd-decision">
+          <div class="pd-decision-text">
+            <span class="pd-step-num">02</span>
+            <h3>Renovação de sessão sem "tempestade" de refresh</h3>
+            <p>
+              Quando o token expira, várias requisições podem receber
+              <strong>401 ao mesmo tempo</strong>. Se cada uma tentasse renovar a
+              sessão sozinha, o app dispararia vários refresh em paralelo e um
+              poderia invalidar o outro.
+            </p>
+            <p>
+              O cliente HTTP usa um <strong>interceptor em fila</strong>: as
+              requisições com erro passam uma de cada vez, a primeira renova o
+              token e as seguintes já reaproveitam o token novo. Cada requisição
+              é repetida <strong>no máximo uma vez</strong>. Se a renovação
+              falhar, a sessão é encerrada de forma limpa.
+            </p>
+          </div>
+          <ol class="pd-seq">
+            <li><span>1</span>Requisição sai com o token atual</li>
+            <li><span>2</span>Servidor responde 401 (token expirado)</li>
+            <li><span>3</span>Erros entram numa fila serial</li>
+            <li><span>4</span>Primeiro da fila renova com o refresh token</li>
+            <li><span>5</span>Requisição é refeita uma única vez</li>
+            <li><span>6</span>Se falhar de novo, logout seguro</li>
+          </ol>
+        </article>
+
+        <!-- 3 -->
+        <article class="pd-decision">
+          <div class="pd-decision-text">
+            <span class="pd-step-num">03</span>
+            <h3>Permissões refletidas na navegação</h3>
+            <p>
+              Os papéis do usuário são lidos do token e decidem quais abas
+              existem, espelhando o menu do sistema web. Um monitor de
+              instituição vê pactuações, turmas e matrículas; a gestão vê o
+              painel de execução; administradores e monitores de execução veem
+              saldos, vigências e movimentações.
+            </p>
+            <p>
+              Como a HIG recomenda <strong>no máximo cinco abas</strong>, o que
+              não cabe na barra para perfis com muitos módulos vai para
+              <strong>Perfil → Mais painéis</strong>, sem esconder
+              funcionalidade.
+            </p>
+          </div>
+          <dl class="pd-roles-table">
+            <div><dt>Instituição</dt><dd>Pactuações → Turmas → Matrículas, com indicadores, repasses, ocupação e irregularidades</dd></div>
+            <div><dt>Gestão</dt><dd>Painel de Execução: indicadores, evolução por ano, distribuição e ranking</dd></div>
+            <div><dt>Execução</dt><dd>Saldos e limites, vigências de TED e movimentações</dd></div>
+            <div><dt>RCO</dt><dd>TEDs: lista, detalhe e edição de observação</dd></div>
+          </dl>
+        </article>
+
+        <!-- 4 -->
+        <article class="pd-decision">
+          <div class="pd-decision-text">
+            <span class="pd-step-num">04</span>
+            <h3>Uma lista paginada para todas as telas</h3>
+            <p>
+              Pactuações, turmas, matrículas, TEDs e movimentações são listas
+              grandes vindas do servidor. Criei um <strong>widget genérico de
+              lista paginada</strong> que recebe só a função de busca de uma
+              página e cuida do resto: rolagem infinita, campo de busca, puxar
+              para atualizar, estados de vazio e de erro.
+            </p>
+            <p>
+              Para evitar <strong>condição de corrida</strong> (o usuário digita
+              uma nova busca enquanto a anterior ainda carrega), cada carga
+              recebe um número de geração, e respostas de gerações antigas são
+              descartadas.
+            </p>
+          </div>
+          <ol class="pd-seq">
+            <li><span>1</span>Tela informa só como buscar a página N</li>
+            <li><span>2</span>Faltando ~400 px para o fim, carrega a próxima</li>
+            <li><span>3</span>Nova busca incrementa a geração e reinicia</li>
+            <li><span>4</span>Resposta de geração antiga é ignorada</li>
+            <li><span>5</span>Puxar para atualizar recarrega do zero</li>
+          </ol>
+        </article>
+
+        <!-- 5 -->
+        <article class="pd-decision">
+          <div class="pd-decision-text">
+            <span class="pd-step-num">05</span>
+            <h3>Modo demonstração sem servidor</h3>
+            <p>
+              Um <strong>interceptor de demonstração</strong> no cliente HTTP
+              responde às mesmas rotas do backend com dados fictícios, incluindo
+              paginação, busca e latência simulada. Ele é ligado por uma flag de
+              build.
+            </p>
+            <p>
+              Isso permitiu desenvolver e revisar a interface sem depender do
+              servidor, fazer apresentações sem expor dados reais e testar
+              contra o backend local quando necessário, com URLs configuráveis
+              por <code>--dart-define</code>.
+            </p>
+          </div>
+          <dl class="pd-roles-table">
+            <div><dt>Produção</dt><dd>Servidor oficial, login real do Monitor Pronatec</dd></div>
+            <div><dt>Local</dt><dd>Backend e Keycloak locais, com portas redirecionadas no emulador</dd></div>
+            <div><dt>Demo</dt><dd>Dados fictícios gerados no próprio app, sem rede</dd></div>
+          </dl>
+        </article>
+
+        <!-- 6 -->
+        <article class="pd-decision">
+          <div class="pd-decision-text">
+            <span class="pd-step-num">06</span>
+            <h3>Flutter com cara de app nativo da Apple</h3>
+            <p>
+              A interface segue as <strong>Human Interface Guidelines</strong>
+              usando só widgets Cupertino: tab bar, títulos grandes que recolhem
+              ao rolar, busca nativa, listas <em>inset grouped</em>,
+              <em>sheets</em>, <em>action sheets</em> e alertas do iOS.
+            </p>
+            <p>
+              As cores são semânticas, com modo claro e escuro, e o verde
+              institucional entra apenas como cor de destaque. O resultado é um
+              app que parece "de casa" no iPhone sem perder a identidade do
+              IFCE.
+            </p>
+          </div>
+          <div class="pd-swatch">
+            <div class="pd-swatch-row">
+              <span class="pd-swatch-chip" style="background:#164A24"></span>
+              <div><strong>#164A24</strong><small>Verde institucional, só como tint</small></div>
+            </div>
+            <div class="pd-swatch-row">
+              <span class="pd-swatch-chip pd-swatch-split"></span>
+              <div><strong>Cores semânticas</strong><small>Adaptam ao modo claro e escuro</small></div>
+            </div>
+            <div class="pd-swatch-row">
+              <span class="pd-swatch-chip pd-swatch-tabs">5</span>
+              <div><strong>Máx. 5 abas</strong><small>O excedente vai para "Mais painéis"</small></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ESCOPO -->
+    <section class="pd-section pd-split">
+      <h2>Escopo consciente</h2>
+      <div class="pd-split-body">
+        <p>
+          Nem tudo do sistema web faz sentido no celular. Priorizei o que um
+          monitor consulta no dia a dia e deixei documentado o que continua só
+          na web por enquanto:
+        </p>
+        <ul class="pd-list">
+          <li>Acompanhamento orçamentário em planilhas e importação de planilhas</li>
+          <li>Análise da execução da oferta e do cumprimento (RCO)</li>
+          <li>Gestão de usuários, bases, cargos e lotações</li>
+          <li>Exportações em xlsx e pdf</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section class="pd-section pd-split">
+      <h2>Stack</h2>
+      <div class="pd-split-body">
+        <dl class="pd-stack-table">
+          <div><dt>App</dt><dd>Flutter · Dart · widgets Cupertino · Provider</dd></div>
+          <div><dt>Rede</dt><dd>Dio com interceptors (auth, refresh, demo)</dd></div>
+          <div><dt>Auth</dt><dd>Keycloak (OIDC) · PKCE S256 · JWT · flutter_secure_storage · WebView</dd></div>
+          <div><dt>Qualidade</dt><dd><code>flutter analyze</code> · testes de widget · lints oficiais</dd></div>
+          <div><dt>Entrega</dt><dd>APK para Android · TestFlight para iOS</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 João Roberto</p>
+  </footer>
+</body>
+</html>
